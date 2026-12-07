@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+# The checks run here, before anything leaves the machine, rather than in CI: a CI result is read
+# too late, after the change has left the machine.
+#
+#   bin/check.sh     tests (SQLite and MariaDB), phpcs, PHPStan, translations, help manual
+#   composer browser the browser smoke tests (Playwright), when pages may have changed
+#
+# Enable once per clone with: composer hooks   (git config core.hooksPath .githooks)
+# Skip the browser tests once with: SKIP_BROWSER_TESTS=1 git push
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+
+zero=0000000000000000000000000000000000000000
+changed=""
+while read -r local_ref local_sha remote_ref remote_sha; do
+    [ "$local_sha" = "$zero" ] && continue   # deleting a branch
+    if [ "$remote_sha" = "$zero" ]; then
+        # A new branch: compare with where it left main.
+        base=$(git merge-base "$local_sha" origin/main 2>/dev/null || true)
+    else
+        base=$remote_sha
+    fi
+    if [ -z "$base" ]; then
+        changed="$changed"$'\n'"(unknown)"
+    else
+        changed="$changed"$'\n'"$(git diff --name-only "$base" "$local_sha")"
+    fi
+done
+
+# Documentation alone (Markdown at the top, docs/) needs no checks. The help manual is not
+# documentation in this sense: the application serves it and help_audit reads it.
+if ! grep -qvE '^$|^docs/|^[^/]+\.md$' <<<"$changed"; then
+    echo "pre-push: documentation only, checks skipped."
+    exit 0
+fi
+
+echo "pre-push: bin/check.sh"
+if ! bin/check.sh; then
+    echo "pre-push: checks failed; nothing was pushed. Fix the cause and push again." >&2
+    exit 1
+fi
+
+# Pages are made by templates, scripts, styles, controllers, models, configuration and the
+# catalogues; the tests themselves count too.
+if ! grep -qE '^(templates/|webroot/|src/|config/|resources/locales/|tests/Browser/|composer\.(json|lock)|\(unknown\))' <<<"$changed"; then
+    exit 0
+fi
+
+if [ "${SKIP_BROWSER_TESTS:-}" = "1" ]; then
+    echo "pre-push: browser tests skipped (SKIP_BROWSER_TESTS=1)."
+    exit 0
+fi
+
+if ! python3 -I -c 'import playwright' 2>/dev/null; then
+    echo "pre-push: Playwright is not installed here, so the browser tests did not run." >&2
+    echo "pre-push: run them where it is (composer browser) before merging." >&2
+    exit 0
+fi
+
+echo "pre-push: running the browser tests (composer browser)…"
+if ! composer browser; then
+    echo "pre-push: browser tests failed; nothing was pushed. Fix them, or SKIP_BROWSER_TESTS=1 to push anyway." >&2
+    exit 1
+fi

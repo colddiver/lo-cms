@@ -1,0 +1,383 @@
+{
+  "language": "en_CA",
+  "unit": "training",
+  "references": [
+    {
+      "key": "fire-classes-chart",
+      "competency": "fire-classes",
+      "title": {
+        "en": "Fire classes chart",
+        "fr": "Tableau des classes de feux"
+      },
+      "content": {
+        "en": "| Class | What burns | Examples |\n|---|---|---|\n| A | Ordinary combustibles | Paper, wood, cloth, cardboard |\n| B | Flammable liquids and gases | Gasoline, solvents, propane |\n| C | Energized electrical equipment | Computers, panels, appliances |\n| D | Combustible metals | Magnesium, sodium |\n| K | Cooking oils and fats | Deep fryers |\n\nAn extinguisher's label shows the classes it is rated for. Never use water on a class B, C or K fire.",
+        "fr": "| Classe | Ce qui brûle | Exemples |\n|---|---|---|\n| A | Combustibles ordinaires | Papier, bois, tissu, carton |\n| B | Liquides et gaz inflammables | Essence, solvants, propane |\n| C | Équipement électrique sous tension | Ordinateurs, panneaux, appareils |\n| D | Métaux combustibles | Magnésium, sodium |\n| K | Huiles et graisses de cuisson | Friteuses |\n\nL'étiquette d'un extincteur indique les classes pour lesquelles il est homologué. N'utilisez jamais d'eau sur un feu de classe B, C ou K."
+      }
+    },
+    {
+      "key": "floor-plan",
+      "competency": "evacuation-routes",
+      "title": {
+        "en": "Floor plan and evacuation routes",
+        "fr": "Plan d'étage et itinéraires d'évacuation"
+      },
+      "content": {
+        "en": "Each floor has two exit stairwells, **North** and **South**, marked by lit EXIT signs.\n\n- The primary route is the nearest stairwell.\n- The secondary route is the other stairwell, used when the primary is blocked by smoke or fire.\n- Elevators are not used during a fire alarm.\n- The assembly point is the far side of the visitor parking lot.",
+        "fr": "Chaque étage a deux cages d'escalier de sortie, **Nord** et **Sud**, signalées par des panneaux SORTIE lumineux.\n\n- L'itinéraire principal est la cage d'escalier la plus proche.\n- L'itinéraire secondaire est l'autre cage d'escalier, utilisée quand la fumée ou le feu bloque la première.\n- On ne prend pas l'ascenseur pendant une alarme incendie.\n- Le point de rassemblement est au fond du stationnement des visiteurs."
+      }
+    }
+  ],
+  "learning_objects": [
+    {
+      "key": "lo-fire-classes",
+      "competency": "fire-classes",
+      "references": [
+        "fire-classes-chart"
+      ],
+      "title": {
+        "en": "The classes of fire",
+        "fr": "Les classes de feux"
+      },
+      "reference_information": {
+        "en": "Fires are grouped into classes by **what burns**. The class decides which extinguisher can put the fire out safely.",
+        "fr": "Les feux sont regroupés en classes selon **ce qui brûle**. La classe détermine quel extincteur peut éteindre le feu sans danger."
+      },
+      "instructor_information": {
+        "en": "Show the chart, then name an object (a wastebasket, a frying pan, a server) and ask the group for its class.",
+        "fr": "Montrez le tableau, puis nommez un objet (une corbeille, une poêle, un serveur) et demandez au groupe sa classe."
+      },
+      "workbook_information": {
+        "en": "1. Name the class of a fire in a wastebasket.\n2. Name the class of a fire in a deep fryer.\n3. Why is water dangerous on a class C fire?",
+        "fr": "1. Nommez la classe d'un feu de corbeille.\n2. Nommez la classe d'un feu de friteuse.\n3. Pourquoi l'eau est-elle dangereuse sur un feu de classe C ?"
+      }
+    },
+    {
+      "key": "lo-extinguisher-labels",
+      "competency": "extinguisher-labels",
+      "references": [
+        "fire-classes-chart"
+      ],
+      "title": {
+        "en": "Reading an extinguisher label",
+        "fr": "Lire l'étiquette d'un extincteur"
+      },
+      "reference_information": {
+        "en": "The label gives the agent (water, dry chemical, CO₂), the classes it is rated for, and its rating number: a larger number puts out a larger fire.",
+        "fr": "L'étiquette indique l'agent (eau, poudre chimique, CO₂), les classes pour lesquelles l'extincteur est homologué et son indice : plus le chiffre est élevé, plus le feu éteint peut être grand."
+      },
+      "instructor_information": {
+        "en": "Bring one extinguisher of each type on the floor and pass them around.",
+        "fr": "Apportez un extincteur de chaque type présent à l'étage et faites-les circuler."
+      },
+      "workbook_information": {
+        "en": "Find the extinguisher nearest your desk and write down its type and classes.",
+        "fr": "Trouvez l'extincteur le plus proche de votre bureau et notez son type et ses classes."
+      }
+    },
+    {
+      "key": "lo-pass",
+      "competency": "pass-technique",
+      "references": [],
+      "title": {
+        "en": "The PASS technique",
+        "fr": "La technique PASS"
+      },
+      "reference_information": {
+        "en": "1. **Pull** the pin.\n2. **Aim** at the base of the fire.\n3. **Squeeze** the handle.\n4. **Sweep** from side to side.\n\nKeep your back to an exit and stay two to three metres away.",
+        "fr": "1. **Tirez** la goupille.\n2. **Visez** la base du feu.\n3. **Serrez** la poignée.\n4. **Balayez** d'un côté à l'autre.\n\nGardez une sortie dans votre dos et restez à deux ou trois mètres."
+      },
+      "instructor_information": {
+        "en": "Demonstrate with a training extinguisher; each learner repeats the four steps aloud.",
+        "fr": "Faites la démonstration avec un extincteur d'entraînement ; chaque participant répète les quatre étapes à voix haute."
+      },
+      "workbook_information": {
+        "en": "Write the four steps of PASS in order.",
+        "fr": "Écrivez dans l'ordre les quatre étapes de la technique PASS."
+      }
+    },
+    {
+      "key": "lo-evacuation-routes",
+      "competency": "evacuation-routes",
+      "references": [
+        "floor-plan"
+      ],
+      "title": {
+        "en": "The evacuation routes of your floor",
+        "fr": "Les itinéraires d'évacuation de votre étage"
+      },
+      "reference_information": {
+        "en": "A floor fire warden knows both routes from every part of the floor, and which one to use when the other is blocked.",
+        "fr": "Le responsable d'étage connaît les deux itinéraires depuis chaque partie de l'étage, et lequel prendre quand l'autre est bloqué."
+      },
+      "instructor_information": {
+        "en": "Walk both routes with the group before the session ends.",
+        "fr": "Parcourez les deux itinéraires avec le groupe avant la fin de la séance."
+      },
+      "workbook_information": {
+        "en": "Mark your primary and secondary routes on the floor plan.",
+        "fr": "Tracez votre itinéraire principal et votre itinéraire secondaire sur le plan d'étage."
+      }
+    },
+    {
+      "key": "lo-fire-alarm",
+      "competency": "fire-alarm",
+      "references": [],
+      "title": {
+        "en": "When the fire alarm sounds",
+        "fr": "Quand l'alarme incendie retentit"
+      },
+      "reference_information": {
+        "en": "Stop work, take your warden vest, and start the floor's evacuation. Do not wait to find out whether it is a drill.",
+        "fr": "Arrêtez le travail, prenez votre dossard de responsable et lancez l'évacuation de l'étage. N'attendez pas de savoir s'il s'agit d'un exercice."
+      },
+      "instructor_information": {
+        "en": "Play a recording of the building's alarm so learners recognize it.",
+        "fr": "Faites entendre un enregistrement de l'alarme de l'immeuble pour que les participants la reconnaissent."
+      },
+      "workbook_information": {
+        "en": "List, in order, what you do in the first minute after the alarm.",
+        "fr": "Énumérez dans l'ordre ce que vous faites dans la première minute après l'alarme."
+      }
+    }
+  ],
+  "learning_activities": [
+    {
+      "key": "la-briefing",
+      "environment": "A",
+      "delivery_minutes": 45,
+      "strategies": [
+        "presentation",
+        "demonstration"
+      ],
+      "resources": [
+        "projector"
+      ],
+      "learning_objects": [
+        "lo-fire-classes",
+        "lo-extinguisher-labels",
+        "lo-pass"
+      ],
+      "title": {
+        "en": "Extinguisher briefing",
+        "fr": "Séance d'information sur les extincteurs"
+      },
+      "aim": {
+        "en": "Learners name the classes of fire, read an extinguisher's label and describe the PASS technique.",
+        "fr": "Les participants nomment les classes de feux, lisent l'étiquette d'un extincteur et décrivent la technique PASS."
+      },
+      "instructor_information": {
+        "en": "Present the chart (10 min), pass the extinguishers around (15 min), demonstrate PASS (20 min).",
+        "fr": "Présentez le tableau (10 min), faites circuler les extincteurs (15 min), faites la démonstration de PASS (20 min)."
+      },
+      "workbook_information": {
+        "en": "Answer the questions of each learning object.",
+        "fr": "Répondez aux questions de chaque objet d'apprentissage."
+      }
+    },
+    {
+      "key": "la-walkthrough",
+      "environment": "S",
+      "delivery_minutes": 60,
+      "strategies": [
+        "simulation"
+      ],
+      "resources": [],
+      "learning_objects": [
+        "lo-fire-alarm",
+        "lo-evacuation-routes"
+      ],
+      "title": {
+        "en": "Evacuation walk-through",
+        "fr": "Exercice d'évacuation commenté"
+      },
+      "aim": {
+        "en": "Learners respond to a simulated alarm and lead the group along both evacuation routes.",
+        "fr": "Les participants réagissent à une alarme simulée et guident le groupe sur les deux itinéraires d'évacuation."
+      },
+      "instructor_information": {
+        "en": "Warn the floor beforehand. Block the primary route halfway through to make learners switch.",
+        "fr": "Prévenez l'étage à l'avance. Bloquez l'itinéraire principal à mi-parcours pour obliger les participants à changer."
+      },
+      "workbook_information": {
+        "en": "After the walk-through, note what slowed the group down.",
+        "fr": "Après l'exercice, notez ce qui a ralenti le groupe."
+      }
+    }
+  ],
+  "exams": [
+    {
+      "key": "exam-extinguishers",
+      "competencies": [
+        "fire-classes",
+        "extinguisher-labels",
+        "pass-technique"
+      ],
+      "title": {
+        "en": "Extinguishers: written test",
+        "fr": "Extincteurs : examen écrit"
+      },
+      "learner_copy": {
+        "en": "1. Name the five classes of fire and give an example of each.\n2. An extinguisher is labelled 2A:10B:C. On which fires can you use it?\n3. Describe the four steps of PASS.",
+        "fr": "1. Nommez les cinq classes de feux et donnez un exemple de chacune.\n2. Un extincteur porte l'étiquette 2A:10B:C. Sur quels feux pouvez-vous l'utiliser ?\n3. Décrivez les quatre étapes de la technique PASS."
+      },
+      "answer_sheet": {
+        "en": "1. ______\n2. ______\n3. ______",
+        "fr": "1. ______\n2. ______\n3. ______"
+      },
+      "answer_key": {
+        "en": "1. A ordinary combustibles, B flammable liquids, C electrical, D metals, K cooking oils.\n2. Classes A, B and C.\n3. Pull, aim, squeeze, sweep.",
+        "fr": "1. A combustibles ordinaires, B liquides inflammables, C électrique, D métaux, K huiles de cuisson.\n2. Classes A, B et C.\n3. Tirer, viser, serrer, balayer."
+      },
+      "marking_guide": {
+        "en": "One mark per class with its example (5), two for question 2, one per step in the right order (4). Pass: 9 of 11.",
+        "fr": "Un point par classe avec son exemple (5), deux pour la question 2, un par étape dans le bon ordre (4). Réussite : 9 sur 11."
+      }
+    }
+  ],
+  "courses": [
+    {
+      "code": "FFW-101",
+      "duration_minutes": 120,
+      "prerequisites": [],
+      "exams": [
+        "exam-extinguishers"
+      ],
+      "outline": [
+        {
+          "group": {
+            "en": "Portable fire extinguishers",
+            "fr": "Extincteurs portatifs"
+          }
+        },
+        {
+          "activity": "la-briefing",
+          "objects": [
+            "lo-fire-classes",
+            "lo-extinguisher-labels",
+            "lo-pass"
+          ]
+        },
+        {
+          "group": {
+            "en": "Evacuating the floor",
+            "fr": "Évacuer l'étage"
+          }
+        },
+        {
+          "activity": "la-walkthrough",
+          "objects": [
+            "lo-fire-alarm",
+            "lo-evacuation-routes"
+          ]
+        }
+      ],
+      "title": {
+        "en": "Floor Fire Warden",
+        "fr": "Responsable d'étage en cas d'incendie"
+      },
+      "introduction": {
+        "en": "Every floor has a fire warden who starts the evacuation when the alarm sounds and checks that nobody is left behind. This course is for employees who have agreed to be the warden, or the alternate, of their floor.",
+        "fr": "Chaque étage a un responsable qui lance l'évacuation quand l'alarme retentit et vérifie que personne n'est resté en arrière. Ce cours s'adresse aux employés qui ont accepté d'être le responsable, ou le suppléant, de leur étage."
+      },
+      "summary": {
+        "en": "At the end of the course, you can:\n\n- name the classes of fire and choose the right extinguisher from its label;\n- describe the PASS technique;\n- respond to the fire alarm and lead your floor along both evacuation routes.",
+        "fr": "À la fin du cours, vous pouvez :\n\n- nommer les classes de feux et choisir le bon extincteur d'après son étiquette ;\n- décrire la technique PASS ;\n- réagir à l'alarme incendie et guider votre étage sur les deux itinéraires d'évacuation."
+      },
+      "course_standards": {
+        "en": "- **Prerequisites:** none.\n- **To pass:** 9 of 11 on the written test, and leading the group through the walk-through.\n- **Exams:** one written test.\n- **Theory and practice:** about 45 minutes of each.",
+        "fr": "- **Préalables :** aucun.\n- **Réussite :** 9 sur 11 à l'examen écrit, et guider le groupe pendant l'exercice d'évacuation.\n- **Examens :** un examen écrit.\n- **Théorie et pratique :** environ 45 minutes de chacune."
+      },
+      "training_standards": {
+        "en": "- **Instructor:** a fire warden of at least one year who has taught this course with a qualified instructor.\n- **Client:** the building's health and safety committee.",
+        "fr": "- **Formateur :** un responsable d'étage depuis au moins un an, qui a donné ce cours avec un formateur qualifié.\n- **Client :** le comité de santé et de sécurité de l'immeuble."
+      },
+      "schedule": {
+        "en": "| Time | Part |\n|---|---|\n| 0:00 | Extinguisher briefing (45 min) |\n| 0:45 | Break (5 min) |\n| 0:50 | Evacuation walk-through (60 min) |\n| 1:50 | Written test (10 min) |",
+        "fr": "| Heure | Partie |\n|---|---|\n| 0 h 00 | Séance d'information sur les extincteurs (45 min) |\n| 0 h 45 | Pause (5 min) |\n| 0 h 50 | Exercice d'évacuation commenté (60 min) |\n| 1 h 50 | Examen écrit (10 min) |"
+      }
+    }
+  ],
+  "staffing_processes": [
+    {
+      "key": "sp-warden-appointment",
+      "title": {
+        "en": "Appointing floor fire wardens",
+        "fr": "Désignation des responsables d'étage"
+      },
+      "description": {
+        "en": "Each floor's manager appoints a warden and an alternate among the volunteers of the floor. Only employees who have completed the employee fire-safety orientation can volunteer. The appointment meeting explains what the warden does during an alarm.",
+        "fr": "Le gestionnaire de chaque étage désigne un responsable et un suppléant parmi les volontaires de l'étage. Seuls les employés qui ont suivi l'orientation des employés sur la sécurité incendie peuvent se porter volontaires. La rencontre de désignation explique ce que fait le responsable pendant une alarme."
+      },
+      "competencies": [
+        [
+          "report-emergency",
+          "A"
+        ],
+        [
+          "warden-role",
+          "X"
+        ]
+      ]
+    }
+  ],
+  "external_trainings": [
+    {
+      "key": "et-live-fire",
+      "title": {
+        "en": "Live-fire extinguisher practice",
+        "fr": "Pratique d'extinction sur feu réel"
+      },
+      "provider": "City fire department",
+      "description": {
+        "en": "A two-hour session at the fire department's training ground: each participant puts out a contained fire with a water and a dry-chemical extinguisher. Renewed every three years.",
+        "fr": "Une séance de deux heures au terrain d'entraînement du service d'incendie : chaque participant éteint un feu contrôlé avec un extincteur à eau et un extincteur à poudre. À renouveler tous les trois ans."
+      },
+      "competencies": [
+        [
+          "operate-extinguisher",
+          "S"
+        ]
+      ]
+    }
+  ],
+  "curricula": [
+    {
+      "table": "floor-fire-warden",
+      "title": {
+        "en": "Floor fire warden qualification",
+        "fr": "Qualification de responsable d'étage"
+      },
+      "description": {
+        "en": "How an employee becomes the fire warden, or the alternate, of a floor: appointment, the in-house course, and practice with a real fire.",
+        "fr": "Comment un employé devient responsable, ou suppléant, d'un étage en cas d'incendie : la désignation, le cours interne et la pratique sur un feu réel."
+      },
+      "maintenance": {
+        "en": "- Wardens lead their floor in the evacuation drill held twice a year.\n- The live-fire practice is renewed every three years.",
+        "fr": "- Les responsables guident leur étage lors de l'exercice d'évacuation tenu deux fois par année.\n- La pratique sur feu réel est renouvelée tous les trois ans."
+      },
+      "outline": [
+        {
+          "group": {
+            "en": "Appointment",
+            "fr": "Désignation"
+          }
+        },
+        {
+          "staffing": "sp-warden-appointment"
+        },
+        {
+          "group": {
+            "en": "Training",
+            "fr": "Formation"
+          }
+        },
+        {
+          "course": "FFW-101"
+        },
+        {
+          "external": "et-live-fire"
+        }
+      ]
+    }
+  ]
+}

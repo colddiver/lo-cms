@@ -1,0 +1,31 @@
+# Production: docker compose up -d --build   (builds the image from this repository's Dockerfile)
+# Set SECURITY_SALT and APP_FULL_BASE_URL in .env (see .env.example).
+services:
+  lo-cms:
+    image: lo-cms:latest
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - lo-cms-data:/data
+
+  # Optional: MariaDB instead of SQLite. Uncomment, and set in .env:
+  # DATABASE_URL=mysql://locms:change-me@db/locms?encoding=utf8mb4
+  # db:
+  #   image: mariadb:11
+  #   restart: unless-stopped
+  #   environment:
+  #     MARIADB_DATABASE: locms
+  #     MARIADB_USER: locms
+  #     MARIADB_PASSWORD: change-me
+  #     MARIADB_RANDOM_ROOT_PASSWORD: "1"
+  #   volumes:
+  #     - lo-cms-db:/var/lib/mysql
+
+volumes:
+  lo-cms-data:
+  # lo-cms-db:

@@ -1,0 +1,31 @@
+{
+  "turns": [
+    {"text": "", "calls": [{"name": "search_courseware", "input": {"words": "warden"}}]},
+    {"text": "The **Floor Fire Warden** course trains floor fire wardens. It is part of the [Floor fire warden qualification](/curricula)."}
+  ],
+  "scripts": [
+    {
+      "match": "Draft learning objects",
+      "turns": [
+        {"text": "", "calls": [{"name": "propose_learning_objects", "input": {
+          "title": "Sweeping the floor and reporting",
+          "items": [
+            {"competency_id": 13, "title": "Sweeping a floor before leaving it", "reference_information": "Check every room, washroom and storeroom. Close the doors behind you.", "note": "No learning object teaches the sweep yet."},
+            {"competency_id": 18, "title": "Reporting to the responding team", "reference_information": "Say who is missing, where the fire is and what you saw."}
+          ]
+        }}]},
+        {"text": "I drafted two learning objects: review them on the proposal's page."}
+      ]
+    },
+    {
+      "match": "Shorten the PASS",
+      "turns": [
+        {"text": "", "calls": [{"name": "propose_changes", "input": {
+          "title": "A shorter PASS technique",
+          "items": [{"type": "LearningObjects", "id": 3, "fields": {"title": "PASS: pull, aim, squeeze, sweep"}, "note": "The title says the four steps."}]
+        }}]},
+        {"text": "Review the change on the proposal's page."}
+      ]
+    }
+  ]
+}

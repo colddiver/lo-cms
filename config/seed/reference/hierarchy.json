@@ -1,0 +1,174 @@
+{
+  "language": "en_CA",
+  "competencies": [
+    {
+      "level": "area",
+      "key": "workplace-safety",
+      "label": {
+        "en": "Workplace safety",
+        "fr": "Sécurité au travail"
+      },
+      "children": [
+        {
+          "level": "general",
+          "key": "respond-to-fire",
+          "label": {
+            "en": "Respond to fire emergencies",
+            "fr": "Intervenir en cas d'incendie"
+          },
+          "children": [
+            {
+              "level": "specific",
+              "key": "use-extinguisher",
+              "label": {
+                "en": "Use a portable fire extinguisher",
+                "fr": "Utiliser un extincteur portatif"
+              },
+              "children": [
+                {
+                  "level": "sub",
+                  "key": "fire-classes",
+                  "verb": "c-list",
+                  "body": {
+                    "en": "the classes of fire",
+                    "fr": "les classes de feux"
+                  }
+                },
+                {
+                  "level": "sub",
+                  "key": "extinguisher-labels",
+                  "verb": "c-identify",
+                  "body": {
+                    "en": "the type of an extinguisher from its label",
+                    "fr": "le type d'un extincteur d'après son étiquette"
+                  }
+                },
+                {
+                  "level": "sub",
+                  "key": "pass-technique",
+                  "verb": "c-describe",
+                  "body": {
+                    "en": "the PASS technique",
+                    "fr": "la technique PASS"
+                  }
+                },
+                {
+                  "level": "sub",
+                  "key": "operate-extinguisher",
+                  "verb": "p-operate",
+                  "body": {
+                    "en": "a portable fire extinguisher",
+                    "fr": "un extincteur portatif"
+                  }
+                }
+              ]
+            },
+            {
+              "level": "specific",
+              "key": "evacuate-building",
+              "label": {
+                "en": "Evacuate a building",
+                "fr": "Évacuer un bâtiment"
+              },
+              "children": [
+                {
+                  "level": "sub",
+                  "key": "evacuation-routes",
+                  "verb": "c-identify",
+                  "body": {
+                    "en": "the evacuation routes of a floor",
+                    "fr": "les voies d'évacuation d'un étage"
+                  }
+                },
+                {
+                  "level": "sub",
+                  "key": "fire-alarm",
+                  "verb": "c-explain",
+                  "body": {
+                    "en": "what to do when the fire alarm sounds",
+                    "fr": "quoi faire quand l'alarme incendie retentit"
+                  }
+                },
+                {
+                  "level": "sub",
+                  "key": "warden-role",
+                  "verb": "a-value",
+                  "body": {
+                    "en": "the role of the floor fire warden",
+                    "fr": "le rôle du responsable d'étage"
+                  }
+                },
+                {
+                  "level": "sub",
+                  "key": "coordinate-evacuation",
+                  "verb": "p-coordinate",
+                  "body": {
+                    "en": "the evacuation of a floor",
+                    "fr": "l'évacuation d'un étage"
+                  }
+                },
+                {
+                  "level": "sub",
+                  "key": "floor-sweep",
+                  "verb": "p-perform",
+                  "body": {
+                    "en": "a sweep of the floor before leaving it",
+                    "fr": "une vérification de l'étage avant de le quitter"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "area",
+      "key": "communications",
+      "label": {
+        "en": "Communications",
+        "fr": "Communications"
+      },
+      "children": [
+        {
+          "level": "general",
+          "key": "communicate-emergency",
+          "label": {
+            "en": "Communicate in an emergency",
+            "fr": "Communiquer en situation d'urgence"
+          },
+          "children": [
+            {
+              "level": "specific",
+              "key": "report-emergency",
+              "label": {
+                "en": "Report an emergency",
+                "fr": "Signaler une urgence"
+              },
+              "children": [
+                {
+                  "level": "sub",
+                  "key": "emergency-call",
+                  "verb": "c-list",
+                  "body": {
+                    "en": "the information an emergency call must give",
+                    "fr": "les renseignements qu'un appel d'urgence doit donner"
+                  }
+                },
+                {
+                  "level": "sub",
+                  "key": "status-report",
+                  "verb": "c-prepare",
+                  "body": {
+                    "en": "a status report for the responding team",
+                    "fr": "un compte rendu de situation pour l'équipe d'intervention"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

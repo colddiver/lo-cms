@@ -1,0 +1,10 @@
+.git
+.gitea
+vendor
+data/*
+tmp/*
+logs/*
+config/app_local.php
+.env
+.phpunit.cache
+webroot/vendor

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- lo-cms icon: a competency (top) branches into sub-competencies, each built from learning
+     objects (the blocks). 1024 x 1024, flat colours. Render with: python3 render-icon.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>lo-cms</title>
+  <!-- background: ocean blue, rounded like an app icon -->
+  <rect width="1024" height="1024" rx="224" fill="#0f64a9"/>
+  <!-- links -->
+  <g stroke="#eaf3fa" stroke-width="48" stroke-linecap="round" fill="none">
+    <path d="M512 262 L300 520 M512 262 L724 520"/>
+    <path d="M300 520 L196 790 M300 520 L404 790 M724 520 L620 790 M724 520 L828 790"/>
+  </g>
+  <!-- competency and sub-competencies -->
+  <circle cx="512" cy="262" r="112" fill="#eaf3fa"/>
+  <circle cx="300" cy="520" r="84" fill="#eaf3fa"/>
+  <circle cx="724" cy="520" r="84" fill="#eaf3fa"/>
+  <!-- learning objects: building blocks, one highlighted -->
+  <g fill="#032341" stroke="#eaf3fa" stroke-width="32">
+    <rect x="126" y="720" width="140" height="140" rx="28"/>
+    <rect x="334" y="720" width="140" height="140" rx="28" fill="#6fb3e0"/>
+    <rect x="550" y="720" width="140" height="140" rx="28"/>
+    <rect x="758" y="720" width="140" height="140" rx="28"/>
+  </g>
+</svg>

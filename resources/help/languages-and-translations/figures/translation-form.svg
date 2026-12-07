@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300">
+  <!-- A Crud form: reference language select, the reference text, a French translation box, and an untranslated mark as readers see it. -->
+  <rect class="hf-panel" x="1" y="1" width="558" height="298" rx="6"/>
+  <text class="hf-t hf-t-b" x="20" y="30">{{Reference language}}</text>
+  <rect class="hf-field" x="20" y="40" width="200" height="26" rx="4"/>
+  <text class="hf-t" x="30" y="58">English</text>
+  <text class="hf-t hf-t-b" x="20" y="90">{{Name}}</text>
+  <rect class="hf-field" x="20" y="100" width="300" height="26" rx="4"/>
+  <text class="hf-t" x="30" y="118">Operate</text>
+  <rect class="hf-bar" x="20" y="142" width="320" height="96" rx="6"/>
+  <text class="hf-t hf-t-b" x="32" y="162">{{Translation: {0}|Français}}</text>
+  <text class="hf-t hf-t-sm hf-t-mut" x="32" y="182">{{Name}}</text>
+  <rect class="hf-field" x="32" y="190" width="290" height="26" rx="4"/>
+  <text class="hf-t" x="42" y="208">Utiliser</text>
+  <rect class="hf-btn-primary" x="20" y="256" width="100" height="30" rx="4"/>
+  <text class="hf-t hf-t-on" x="70" y="276" text-anchor="middle">{{Save}}</text>
+  <rect class="hf-warn" x="370" y="100" width="170" height="26" rx="4"/>
+  <text class="hf-t hf-t-sm" x="380" y="117">Operate · {{untranslated}}</text>
+</svg>

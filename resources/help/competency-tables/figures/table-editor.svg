@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260">
+  <!-- The competency table editor: rows on the left (insert point, competency, environment, move and remove), the hierarchy picker on the right. Callouts 1-3 match the numbered steps. -->
+  <rect class="hf-panel" x="1" y="1" width="638" height="258" rx="6"/>
+  <text class="hf-t hf-t-b" x="16" y="26">{{Competencies for this job}}</text>
+  <rect class="hf-bar" x="16" y="38" width="370" height="24"/>
+  <text class="hf-t hf-t-sm hf-t-b" x="44" y="54">{{Competency}}</text>
+  <text class="hf-t hf-t-sm hf-t-b" x="250" y="54">{{Environment}}</text>
+  <rect class="hf-field" x="16" y="62" width="370" height="44"/>
+  <circle class="hf-field" cx="30" cy="84" r="6"/>
+  <rect class="hf-bar" x="44" y="70" width="180" height="7" rx="3"/>
+  <rect class="hf-bar" x="44" y="88" width="150" height="7" rx="3"/>
+  <rect class="hf-field" x="250" y="74" width="70" height="20" rx="3"/>
+  <text class="hf-t hf-t-sm" x="258" y="88">A</text>
+  <rect class="hf-btn" x="330" y="74" width="16" height="20" rx="3"/><rect class="hf-btn" x="348" y="74" width="16" height="20" rx="3"/><rect class="hf-btn" x="366" y="74" width="16" height="20" rx="3"/>
+  <rect class="hf-chip" x="16" y="106" width="370" height="44"/>
+  <circle class="hf-call" cx="30" cy="128" r="6"/>
+  <rect class="hf-bar" x="44" y="114" width="180" height="7" rx="3"/>
+  <rect class="hf-bar" x="44" y="132" width="150" height="7" rx="3"/>
+  <rect class="hf-field" x="250" y="118" width="70" height="20" rx="3"/>
+  <text class="hf-t hf-t-sm" x="258" y="132">S</text>
+  <rect class="hf-btn" x="330" y="118" width="16" height="20" rx="3"/><rect class="hf-btn" x="348" y="118" width="16" height="20" rx="3"/><rect class="hf-btn" x="366" y="118" width="16" height="20" rx="3"/>
+  <circle class="hf-call" cx="236" cy="128" r="8"/><text class="hf-call-t" x="236" y="132">3</text>
+  <circle class="hf-call" cx="10" cy="128" r="8"/><text class="hf-call-t" x="10" y="132">4</text>
+  <rect class="hf-panel" x="404" y="20" width="220" height="200" rx="4"/>
+  <text class="hf-t hf-t-sm hf-t-b" x="414" y="38">{{The hierarchy}}</text>
+  <rect class="hf-field" x="414" y="46" width="200" height="22" rx="3"/>
+  <rect class="hf-bar" x="420" y="53" width="70" height="7" rx="3"/>
+  <rect class="hf-btn-primary" x="424" y="80" width="16" height="16" rx="3"/><text class="hf-t hf-t-on hf-t-b" x="428" y="92">+</text>
+  <rect class="hf-bar" x="446" y="84" width="130" height="7" rx="3"/>
+  <rect class="hf-btn-primary" x="436" y="104" width="16" height="16" rx="3"/><text class="hf-t hf-t-on hf-t-b" x="440" y="116">+</text>
+  <rect class="hf-bar" x="458" y="108" width="130" height="7" rx="3"/>
+  <rect class="hf-btn-primary" x="436" y="128" width="16" height="16" rx="3"/><text class="hf-t hf-t-on hf-t-b" x="440" y="140">+</text>
+  <rect class="hf-bar" x="458" y="132" width="130" height="7" rx="3"/>
+  <circle class="hf-call" cx="604" cy="57" r="8"/><text class="hf-call-t" x="604" y="61">2</text>
+  <rect class="hf-btn-primary" x="16" y="216" width="90" height="28" rx="4"/>
+  <text class="hf-t hf-t-on" x="61" y="235" text-anchor="middle">{{Save}}</text>
+  <circle class="hf-call" cx="118" cy="230" r="8"/><text class="hf-call-t" x="118" y="234">5</text>
+</svg>

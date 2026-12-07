@@ -1,0 +1,4021 @@
+# LANGUAGE translation of CakePHP Application
+# Copyright YEAR NAME <EMAIL@ADDRESS>
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"POT-Creation-Date: 2026-12-06 16:25+0000\n"
+"PO-Revision-Date: YYYY-mm-DD HH:MM+ZZZZ\n"
+"Last-Translator: NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: ./src/Ai/AiRefusedException.php:17
+msgid "The AI suggestion was set aside because it did not pass the checks. You can try again or continue without it."
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:180
+#: ./templates/Competencies/draft_branch.php:25
+#: ./templates/Competencies/form.php:36
+#: ./templates/Competencies/import.php:13
+#: ./templates/Competencies/index.php:15
+#: ./templates/Competencies/index.php:19
+#: ./templates/Competencies/view.php:22
+msgid "Competency hierarchy"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:181
+#: ./templates/CompetencyTables/form.php:31
+#: ./templates/CompetencyTables/index.php:8
+#: ./templates/CompetencyTables/index.php:12
+#: ./templates/CompetencyTables/view.php:22
+#: ./templates/layout/default.php:36
+msgid "Competency tables"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:182
+#: ./src/Controller/ReferencesController.php:29
+#: ./src/Service/Search/CoursewareSearch.php:60
+#: ./templates/layout/default.php:46
+msgid "References"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:183
+#: ./src/Controller/LearningObjectsController.php:37
+#: ./src/Service/Search/CoursewareSearch.php:58
+#: ./templates/layout/default.php:45
+msgid "Learning objects"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:184
+#: ./src/Controller/LearningActivitiesController.php:36
+#: ./src/Service/Search/CoursewareSearch.php:59
+#: ./templates/layout/default.php:48
+msgid "Learning activities"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:185
+#: ./src/Controller/ExamsController.php:36
+#: ./src/Service/Search/CoursewareSearch.php:61
+#: ./templates/Publications/pdf/manual.php:64
+#: ./templates/Publications/pdf/manual.php:217
+#: ./templates/element/documents/courses_after.php:94
+#: ./templates/element/documents/courses_form_after.php:153
+#: ./templates/layout/default.php:49
+msgid "Exams"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:186
+#: ./src/Controller/CoursesController.php:42
+#: ./src/Service/Help/HelpSections.php:37
+#: ./src/Service/Search/CoursewareSearch.php:57
+#: ./templates/Publications/view.php:30
+#: ./templates/layout/default.php:40
+msgid "Courses"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:187
+#: ./src/Controller/CurriculaController.php:42
+#: ./src/Service/Help/HelpSections.php:38
+#: ./src/Service/Search/CoursewareSearch.php:56
+#: ./templates/layout/default.php:41
+msgid "Curricula"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:188
+#: ./src/Controller/ExternalTrainingsController.php:18
+#: ./src/Controller/ExternalTrainingsController.php:26
+#: ./src/Model/Entity/CurriculumItem.php:57
+#: ./src/Service/Search/CoursewareSearch.php:62
+#: ./templates/element/documents/curricula_form_after.php:60
+#: ./templates/layout/default.php:52
+msgid "External training"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:189
+#: ./src/Controller/StaffingProcessesController.php:27
+#: ./src/Service/Search/CoursewareSearch.php:63
+#: ./templates/layout/default.php:53
+msgid "Staffing processes"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:190
+#: ./src/Controller/Admin/GlossaryTermsController.php:32
+#: ./templates/Admin/Dashboard/index.php:15
+msgid "Glossary"
+msgstr ""
+
+#: ./src/Ai/AiSettings.php:191
+#: ./src/Controller/Admin/VerbsController.php:33
+#: ./templates/Admin/Dashboard/index.php:12
+msgid "Verbs"
+msgstr ""
+
+#: ./src/Ai/AiUnavailableException.php:19
+#: ./src/Service/Assistant/Assistant.php:96
+#: ./templates/element/assistant_panel.php:10
+msgid "AI assistance is not available right now. You can continue without it."
+msgstr ""
+
+#: ./src/Controller/AccountController.php:32
+msgid "Your account has been saved."
+msgstr ""
+
+#: ./src/Controller/AccountController.php:36
+msgid "Your account could not be saved. Check the form."
+msgstr ""
+
+#: ./src/Controller/Admin/AiController.php:65
+msgid "AI settings saved. Run \"bin/cake ai check\" on the server to test the connections."
+msgstr ""
+
+#: ./src/Controller/Admin/CrudController.php:134
+#: ./src/Controller/Admin/CrudController.php:164
+#: ./src/Controller/CompetenciesController.php:115
+#: ./src/Controller/CompetenciesController.php:145
+#: ./src/Controller/DocumentsController.php:240
+#: ./src/Controller/DocumentsController.php:290
+msgid "{0} saved."
+msgstr ""
+
+#: ./src/Controller/Admin/CrudController.php:138
+#: ./src/Controller/Admin/CrudController.php:168
+#: ./src/Controller/CompetenciesController.php:119
+#: ./src/Controller/CompetenciesController.php:149
+#: ./src/Controller/DocumentsController.php:244
+#: ./src/Controller/DocumentsController.php:294
+msgid "{0} could not be saved. Check the form."
+msgstr ""
+
+#: ./src/Controller/Admin/CrudController.php:159
+#: ./src/Controller/CompetenciesController.php:140
+#: ./src/Controller/CompetencyTablesController.php:129
+#: ./src/Controller/DocumentsController.php:274
+msgid "{0} is editing this record. Your changes were not saved."
+msgstr ""
+
+#: ./src/Controller/Admin/CrudController.php:159
+#: ./src/Controller/CompetenciesController.php:140
+#: ./src/Controller/CompetencyTablesController.php:129
+#: ./src/Controller/DocumentsController.php:274
+#: ./src/Controller/LocksController.php:30
+msgid "Someone"
+msgstr ""
+
+#: ./src/Controller/Admin/CrudController.php:191
+msgid "{0} is in use, so it was retired instead of deleted."
+msgstr ""
+
+#: ./src/Controller/Admin/CrudController.php:193
+msgid "{0} is in use and cannot be deleted."
+msgstr ""
+
+#: ./src/Controller/Admin/CrudController.php:196
+#: ./src/Controller/DocumentsController.php:345
+msgid "{0} deleted."
+msgstr ""
+
+#: ./src/Controller/Admin/CrudController.php:198
+msgid "{0} could not be deleted."
+msgstr ""
+
+#: ./src/Controller/Admin/GlossaryTermsController.php:40
+msgid "Glossary term"
+msgstr ""
+
+#: ./src/Controller/Admin/GlossaryTermsController.php:57
+#: ./src/Controller/Admin/GlossaryTermsController.php:69
+msgid "Term"
+msgstr ""
+
+#: ./src/Controller/Admin/GlossaryTermsController.php:58
+#: ./src/Controller/Admin/GlossaryTermsController.php:72
+#: ./src/Controller/Admin/LookupsController.php:72
+#: ./src/Controller/Admin/LookupsController.php:91
+#: ./src/Controller/Admin/UnitsController.php:47
+#: ./src/Controller/Admin/UnitsController.php:56
+#: ./src/Controller/Admin/VerbsController.php:85
+#: ./templates/Competencies/form.php:91
+#: ./templates/Competencies/view.php:47
+#: ./templates/CompetencyTables/form.php:50
+msgid "Key"
+msgstr ""
+
+#: ./src/Controller/Admin/GlossaryTermsController.php:59
+#: ./src/Controller/Admin/GlossaryTermsController.php:70
+msgid "Notes"
+msgstr ""
+
+#: ./src/Controller/Admin/GlossaryTermsController.php:70
+msgid "When to use it, or what to avoid. Not sent to the model."
+msgstr ""
+
+#: ./src/Controller/Admin/GlossaryTermsController.php:71
+#: ./src/Controller/Admin/LookupsController.php:93
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:64
+#: ./src/Controller/Admin/UnitsController.php:58
+#: ./src/Controller/Admin/VerbsController.php:90
+#: ./templates/Admin/Crud/form.php:42
+#: ./templates/Competencies/form.php:64
+#: ./templates/Competencies/form.php:90
+#: ./templates/CompetencyTables/form.php:44
+#: ./templates/CompetencyTables/form.php:49
+#: ./templates/Documents/form.php:103
+#: ./templates/Documents/form.php:104
+msgid "Reference language"
+msgstr ""
+
+#: ./src/Controller/Admin/GlossaryTermsController.php:72
+#: ./templates/CompetencyTables/form.php:50
+msgid "Stable identifier. Leave blank to generate one."
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:31
+#: ./templates/Admin/Dashboard/index.php:11
+msgid "Languages"
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:39
+#: ./templates/Account/edit.php:20
+#: ./templates/Publications/pdf/manual.php:121
+#: ./templates/Publications/view.php:54
+#: ./templates/element/Admin/user_fields.php:13
+#: ./templates/element/documents/courses_publications.php:30
+#: ./templates/element/documents/courses_publications.php:43
+#: ./templates/layout/default.php:78
+msgid "Language"
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:48
+#: ./src/Controller/Admin/LanguagesController.php:62
+msgid "Locale"
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:49
+#: ./src/Controller/Admin/LanguagesController.php:63
+#: ./src/Controller/Admin/LookupsController.php:71
+#: ./src/Controller/Admin/LookupsController.php:92
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:49
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:62
+#: ./src/Controller/Admin/UnitsController.php:47
+#: ./src/Controller/Admin/UnitsController.php:57
+#: ./templates/Admin/Ai/settings.php:39
+#: ./templates/Admin/Users/index.php:17
+msgid "Name"
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:50
+msgid "Default"
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:51
+#: ./src/Controller/Admin/LanguagesController.php:65
+#: ./src/Controller/Admin/LookupsController.php:73
+#: ./src/Controller/Admin/LookupsController.php:95
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:51
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:66
+#: ./src/Controller/Admin/VerbsController.php:71
+#: ./src/Controller/Admin/VerbsController.php:92
+#: ./templates/Admin/Users/index.php:21
+msgid "Active"
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:52
+#: ./src/Controller/Admin/LanguagesController.php:66
+#: ./src/Controller/Admin/LookupsController.php:94
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:65
+#: ./src/Controller/Admin/UnitsController.php:47
+#: ./src/Controller/Admin/UnitsController.php:59
+#: ./src/Controller/Admin/VerbsController.php:91
+msgid "Order"
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:62
+msgid "Such as en_CA or fr_CA. The interface needs a message catalogue for it."
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:63
+msgid "In the language itself, such as Français."
+msgstr ""
+
+#: ./src/Controller/Admin/LanguagesController.php:64
+msgid "Default language"
+msgstr ""
+
+#: ./src/Controller/Admin/LookupsController.php:33
+#: ./templates/Admin/Dashboard/index.php:14
+msgid "Lists"
+msgstr ""
+
+#: ./src/Controller/Admin/LookupsController.php:41
+msgid "List entry"
+msgstr ""
+
+#: ./src/Controller/Admin/LookupsController.php:69
+#: ./src/Controller/Admin/LookupsController.php:89
+msgid "List"
+msgstr ""
+
+#: ./src/Controller/Admin/LookupsController.php:70
+#: ./templates/Competencies/form.php:66
+msgid "Under"
+msgstr ""
+
+#: ./src/Controller/Admin/LookupsController.php:90
+msgid "Under (methods belong to a learning strategy)"
+msgstr ""
+
+#: ./src/Controller/Admin/LookupsController.php:90
+msgid "(top level)"
+msgstr ""
+
+#: ./src/Controller/Admin/LookupsController.php:91
+#: ./src/Controller/Admin/UnitsController.php:56
+msgid "Stable identifier: lower-case letters, digits and hyphens."
+msgstr ""
+
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:31
+#: ./templates/Admin/Dashboard/index.php:13
+#: ./templates/CompetencyTables/view.php:119
+msgid "Performance environments"
+msgstr ""
+
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:39
+msgid "Performance environment"
+msgstr ""
+
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:48
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:61
+#: ./templates/Publications/pdf/manual.php:138
+#: ./templates/element/documents/courses_form.php:11
+#: ./templates/element/documents/courses_meta.php:16
+msgid "Code"
+msgstr ""
+
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:50
+#: ./src/Controller/Admin/PerformanceEnvironmentsController.php:63
+#: ./src/Controller/Admin/VerbsController.php:70
+#: ./src/Controller/Admin/VerbsController.php:87
+msgid "Definition"
+msgstr ""
+
+#: ./src/Controller/Admin/PublicationsController.php:36
+msgid "Publication settings saved."
+msgstr ""
+
+#: ./src/Controller/Admin/UnitsController.php:31
+#: ./templates/Admin/Dashboard/index.php:10
+#: ./templates/Admin/Users/index.php:19
+#: ./templates/Documents/form.php:187
+#: ./templates/Home/index.php:58
+msgid "Units"
+msgstr ""
+
+#: ./src/Controller/Admin/UnitsController.php:39
+#: ./templates/Documents/index.php:36
+#: ./templates/Proposals/view.php:113
+#: ./templates/Search/index.php:22
+#: ./templates/Units/view.php:19
+msgid "Unit"
+msgstr ""
+
+#: ./src/Controller/Admin/UsersController.php:64
+msgid "User {0} invited. They will receive an email to choose a password."
+msgstr ""
+
+#: ./src/Controller/Admin/UsersController.php:65
+msgid "User {0} created, but the invitation email could not be sent. Ask them to use \"Reset password\"."
+msgstr ""
+
+#: ./src/Controller/Admin/UsersController.php:69
+#: ./src/Controller/Admin/UsersController.php:103
+msgid "The user could not be saved. Check the form."
+msgstr ""
+
+#: ./src/Controller/Admin/UsersController.php:95
+msgid "You cannot deactivate your own account."
+msgstr ""
+
+#: ./src/Controller/Admin/UsersController.php:99
+msgid "User {0} saved."
+msgstr ""
+
+#: ./src/Controller/Admin/UsersController.php:125
+msgid "Two-factor authentication reset for {0}. They will set it up again at next sign-in."
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:41
+#: ./src/Controller/Admin/VerbsController.php:67
+#: ./src/Controller/Admin/VerbsController.php:86
+#: ./templates/Competencies/draft_branch.php:95
+#: ./templates/Competencies/form.php:69
+#: ./templates/Competencies/view.php:50
+msgid "Verb"
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:66
+#: ./src/Controller/Admin/VerbsController.php:82
+msgid "Domain"
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:68
+msgid "Rank"
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:69
+msgid "Complexity"
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:85
+msgid "Domain letter, hyphen, verb: c-discuss, a-value, p-operate."
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:88
+msgid "Rank (cognitive verbs, 1 to 6)"
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:89
+msgid "Complexity (psychomotor verbs)"
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:89
+#: ./templates/element/documents/reference_documents_form.php:11
+msgid "(none)"
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:101
+msgid "Low"
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:101
+msgid "Medium"
+msgstr ""
+
+#: ./src/Controller/Admin/VerbsController.php:101
+msgid "High"
+msgstr ""
+
+#: ./src/Controller/AssistantController.php:80
+msgid "Write a message first."
+msgstr ""
+
+#: ./src/Controller/AssistantController.php:128
+msgid "Review the proposal"
+msgstr ""
+
+#: ./src/Controller/AttachmentsController.php:77
+msgid "Choose a file."
+msgstr ""
+
+#: ./src/Controller/AttachmentsController.php:83
+msgid "The file could not be attached."
+msgstr ""
+
+#: ./src/Controller/AttachmentsController.php:85
+msgid "{0} attached. Point to it in the text as attachment:{0}"
+msgstr ""
+
+#: ./src/Controller/AttachmentsController.php:102
+msgid "{0} removed."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:101
+msgid "A sub-competency cannot have competencies under it."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:113
+msgid "Similar sub-competencies already exist. Use one of them, or create this one anyway."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:185
+#: ./src/Controller/CompetencyTablesController.php:157
+#: ./src/Controller/DocumentsController.php:327
+msgid "Brought back"
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:185
+#: ./src/Controller/CompetencyTablesController.php:157
+#: ./src/Controller/DocumentsController.php:327
+#: ./templates/Competencies/view.php:31
+#: ./templates/CompetencyTables/index.php:30
+#: ./templates/CompetencyTables/view.php:28
+#: ./templates/CompetencyTables/view.php:112
+#: ./templates/Documents/index.php:58
+#: ./templates/Documents/view.php:42
+#: ./templates/Documents/view.php:99
+#: ./templates/Documents/view.php:111
+#: ./templates/Units/view.php:45
+#: ./templates/element/competency_rows.php:33
+#: ./templates/element/documents/curricula_after.php:38
+#: ./templates/element/documents/reference_documents_after.php:15
+msgid "Retired"
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:186
+msgid "The competency is back in use."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:186
+msgid "The competency is retired."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:202
+#: ./src/Model/Table/CompetenciesTable.php:228
+msgid "This competency is used; retire it instead."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:207
+msgid "The competency was deleted."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:226
+msgid "Imported from {0}"
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:230
+msgid "Import done: {0} added, {1} updated, {2} unchanged."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:246
+msgid "Choose a JSON or CSV file."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:299
+msgid "Upload a text file (.txt or .md), or paste the text."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:305
+msgid "Paste the material, or upload it as a text file."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:307
+msgid "The file is not UTF-8 text."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:388
+msgid "Choose a verb and write the body first."
+msgstr ""
+
+#: ./src/Controller/CompetenciesController.php:282
+msgid "{0} competency added from the draft."
+msgid_plural "{0} competencies added from the draft."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./src/Controller/CompetenciesController.php:287
+msgid "{0} left out."
+msgid_plural "{0} left out."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./src/Controller/CompetencyTablesController.php:103
+#: ./src/Controller/CompetencyTablesController.php:134
+msgid "Competency table saved."
+msgstr ""
+
+#: ./src/Controller/CompetencyTablesController.php:107
+#: ./src/Controller/CompetencyTablesController.php:138
+msgid "The competency table could not be saved. Check the form."
+msgstr ""
+
+#: ./src/Controller/CompetencyTablesController.php:158
+msgid "The competency table is back in use."
+msgstr ""
+
+#: ./src/Controller/CompetencyTablesController.php:158
+msgid "The competency table is retired."
+msgstr ""
+
+#: ./src/Controller/CompetencyTablesController.php:176
+msgid "The table has no rows yet."
+msgstr ""
+
+#: ./src/Controller/CompetencyTablesController.php:197
+msgid "Describe the job first: the draft is made from the description."
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:34
+#: ./src/Model/Entity/CurriculumItem.php:58
+#: ./src/Service/Publications/ManualContent.php:85
+#: ./src/Service/Search/CoursewareSearch.php:57
+#: ./templates/Publications/view.php:21
+#: ./templates/Publications/view.php:52
+#: ./templates/element/documents/curricula_form_after.php:61
+msgid "Course"
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:59
+#: ./src/Service/Assistant/Proposals.php:93
+#: ./templates/Publications/pdf/manual.php:148
+msgid "Introduction"
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:59
+msgid "What the course is about and who it is for."
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:60
+#: ./src/Service/Assistant/Proposals.php:94
+#: ./templates/Publications/pdf/manual.php:146
+#: ./templates/Publications/pdf/manual.php:147
+#: ./templates/Publications/pdf/manual.php:148
+msgid "Summary"
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:60
+msgid "What learners will be able to do at the end."
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:62
+#: ./src/Service/Assistant/Proposals.php:95
+#: ./templates/Publications/pdf/manual.php:146
+#: ./templates/Publications/pdf/manual.php:148
+msgid "Course standards"
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:64
+msgid "For learners: prerequisites, pass or fail criteria, number of exams, theory and practice ratio."
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:66
+#: ./src/Service/Assistant/Proposals.php:96
+#: ./templates/Publications/pdf/manual.php:146
+msgid "Course training standards"
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:66
+msgid "Qualifying bodies, instructor qualifications, client."
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:67
+#: ./src/Service/Assistant/Proposals.php:97
+#: ./templates/Publications/pdf/manual.php:146
+msgid "Schedule"
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:67
+msgid "When each part of the outline is given."
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:147
+#: ./templates/element/documents/learning_activities_form.php:31
+msgid "{0} min"
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:203
+msgid "Put learning objects in the outline first, or pick some to start from."
+msgstr ""
+
+#: ./src/Controller/CoursesController.php:231
+msgid "Put learning objects in the outline first."
+msgstr ""
+
+#: ./src/Controller/CurriculaController.php:34
+#: ./src/Service/Search/CoursewareSearch.php:56
+msgid "Curriculum"
+msgstr ""
+
+#: ./src/Controller/CurriculaController.php:59
+#: ./src/Controller/ExternalTrainingsController.php:35
+#: ./src/Controller/StaffingProcessesController.php:36
+#: ./src/Service/Assistant/Proposals.php:91
+#: ./templates/CompetencyTables/form.php:48
+#: ./templates/CompetencyTables/form.php:57
+msgid "Description"
+msgstr ""
+
+#: ./src/Controller/CurriculaController.php:59
+msgid "Who the curriculum is for and what it qualifies them to do."
+msgstr ""
+
+#: ./src/Controller/CurriculaController.php:61
+#: ./src/Service/Assistant/Proposals.php:92
+msgid "Maintaining the competencies"
+msgstr ""
+
+#: ./src/Controller/CurriculaController.php:63
+msgid "How the competencies are kept up: refreshers, drills, recertification and how often."
+msgstr ""
+
+#: ./src/Controller/CurriculaController.php:163
+msgid "Choose the competency table first."
+msgstr ""
+
+#: ./src/Controller/DocumentsController.php:228
+#: ./src/Service/Assistant/Proposals.php:276
+msgid "Only instructors of a unit can write courseware."
+msgstr ""
+
+#: ./src/Controller/DocumentsController.php:282
+msgid "Draft saved. The published version is unchanged."
+msgstr ""
+
+#: ./src/Controller/DocumentsController.php:328
+msgid "{0} is back in use."
+msgstr ""
+
+#: ./src/Controller/DocumentsController.php:328
+msgid "{0} is retired."
+msgstr ""
+
+#: ./src/Controller/DocumentsController.php:349
+#: ./src/Model/Table/DocumentsTable.php:171
+msgid "This document is used; retire it instead."
+msgstr ""
+
+#: ./src/Controller/DocumentsController.php:471
+msgid "This language is not active."
+msgstr ""
+
+#: ./src/Controller/DocumentsController.php:540
+msgid "You can only choose units you are an instructor of."
+msgstr ""
+
+#: ./src/Controller/DocumentsController.php:542
+msgid "Keep at least one of your units, or you could no longer edit it."
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:28
+#: ./src/Service/Publications/ManualContent.php:139
+#: ./src/Service/Search/CoursewareSearch.php:61
+#: ./templates/Publications/view.php:24
+msgid "Exam"
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:53
+#: ./src/Service/Assistant/Proposals.php:98
+#: ./templates/Publications/pdf/manual.php:220
+msgid "Learner copy"
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:53
+msgid "The questions and tasks, as learners receive them."
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:54
+#: ./src/Service/Assistant/Proposals.php:99
+#: ./templates/Publications/pdf/manual.php:220
+msgid "Answer sheet"
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:54
+msgid "Where learners write their answers, if separate."
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:55
+#: ./src/Service/Assistant/Proposals.php:100
+#: ./templates/Publications/pdf/manual.php:220
+msgid "Answer key"
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:55
+msgid "The expected answers."
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:56
+#: ./src/Service/Assistant/Proposals.php:101
+#: ./templates/Publications/pdf/manual.php:220
+msgid "Marking guide"
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:56
+msgid "How to mark: criteria, points, what passes."
+msgstr ""
+
+#: ./src/Controller/ExamsController.php:113
+msgid "Choose the sub-competencies the exam assesses first."
+msgstr ""
+
+#: ./src/Controller/ExternalTrainingsController.php:35
+msgid "What the training is, how long it takes, how it is assessed and how often it must be renewed."
+msgstr ""
+
+#: ./src/Controller/HelpController.php:75
+#: ./src/Controller/HelpController.php:101
+msgid "That help topic does not exist."
+msgstr ""
+
+#: ./src/Controller/LearningActivitiesController.php:28
+#: ./src/Service/Publications/ManualContent.php:108
+#: ./src/Service/Search/CoursewareSearch.php:59
+#: ./templates/Publications/view.php:22
+msgid "Learning activity"
+msgstr ""
+
+#: ./src/Controller/LearningActivitiesController.php:53
+#: ./src/Service/Assistant/Proposals.php:89
+#: ./templates/Publications/pdf/manual.php:185
+#: ./templates/Publications/pdf/manual.php:188
+msgid "Aim"
+msgstr ""
+
+#: ./src/Controller/LearningActivitiesController.php:53
+msgid "What the activity achieves, in a sentence or two."
+msgstr ""
+
+#: ./src/Controller/LearningActivitiesController.php:54
+#: ./src/Controller/LearningObjectsController.php:55
+#: ./src/Service/Assistant/Proposals.php:87
+#: ./templates/Publications/pdf/manual.php:94
+#: ./templates/Publications/pdf/manual.php:186
+msgid "Instructor information"
+msgstr ""
+
+#: ./src/Controller/LearningActivitiesController.php:54
+msgid "How to run it: setting up, steps, timing, debriefing."
+msgstr ""
+
+#: ./src/Controller/LearningActivitiesController.php:55
+#: ./src/Controller/LearningObjectsController.php:56
+#: ./src/Service/Assistant/Proposals.php:88
+#: ./templates/Publications/pdf/manual.php:109
+#: ./templates/Publications/pdf/manual.php:189
+msgid "Learner workbook information"
+msgstr ""
+
+#: ./src/Controller/LearningActivitiesController.php:55
+msgid "What learners do and fill in."
+msgstr ""
+
+#: ./src/Controller/LearningActivitiesController.php:141
+msgid "Choose the learning objects first."
+msgstr ""
+
+#: ./src/Controller/LearningObjectsController.php:29
+#: ./src/Service/Publications/ManualContent.php:113
+#: ./src/Service/Search/CoursewareSearch.php:58
+#: ./templates/Competencies/view.php:92
+#: ./templates/Publications/view.php:23
+#: ./templates/element/documents/courses_form_after.php:94
+msgid "Learning object"
+msgstr ""
+
+#: ./src/Controller/LearningObjectsController.php:54
+#: ./src/Service/Assistant/Proposals.php:86
+#: ./templates/Publications/pdf/manual.php:96
+msgid "Reference information"
+msgstr ""
+
+#: ./src/Controller/LearningObjectsController.php:54
+msgid "What learners read to acquire the competency: the Reference Manual."
+msgstr ""
+
+#: ./src/Controller/LearningObjectsController.php:55
+msgid "How to teach it and check it was acquired: the Instructor Manual."
+msgstr ""
+
+#: ./src/Controller/LearningObjectsController.php:56
+msgid "Exercises for learners: the Learner Workbook."
+msgstr ""
+
+#: ./src/Controller/LearningObjectsController.php:161
+msgid "Choose the sub-competency first."
+msgstr ""
+
+#: ./src/Controller/LocksController.php:28
+msgid "{0} is editing this record. Your changes cannot be saved until they finish."
+msgstr ""
+
+#: ./src/Controller/ProposalsController.php:110
+msgid "Accepted and saved."
+msgstr ""
+
+#: ./src/Controller/ProposalsController.php:130
+msgid "Discarded."
+msgstr ""
+
+#: ./src/Controller/ProposalsController.php:170
+#: ./src/Service/Assistant/Proposals.php:417
+msgid "This item has already been decided."
+msgstr ""
+
+#: ./src/Controller/ProposalsController.php:155
+msgid "{0} item discarded."
+msgid_plural "{0} items discarded."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./src/Controller/PublicationsController.php:62
+msgid "Choose a manual, a release and a language."
+msgstr ""
+
+#: ./src/Controller/PublicationsController.php:74
+msgid "The manual could not be generated. The error is in the server log."
+msgstr ""
+
+#: ./src/Controller/PublicationsController.php:80
+msgid "{0} generated, with {1} warning(s): see below."
+msgstr ""
+
+#: ./src/Controller/PublicationsController.php:82
+msgid "{0} generated."
+msgstr ""
+
+#: ./src/Controller/PublicationsController.php:123
+msgid "The file of this publication is missing."
+msgstr ""
+
+#: ./src/Controller/PublicationsController.php:131
+msgid "draft"
+msgstr ""
+
+#: ./src/Controller/PublicationsController.php:158
+msgid "Draft deleted."
+msgstr ""
+
+#: ./src/Controller/ReferencesController.php:21
+#: ./src/Service/Publications/ManualContent.php:127
+#: ./src/Service/Search/CoursewareSearch.php:60
+#: ./templates/Competencies/view.php:96
+#: ./templates/Publications/view.php:25
+msgid "Reference"
+msgstr ""
+
+#: ./src/Controller/ReferencesController.php:45
+#: ./src/Service/Assistant/Proposals.php:90
+msgid "Content"
+msgstr ""
+
+#: ./src/Controller/ReferencesController.php:45
+msgid "Shown inside each learning object that includes it, without its own title."
+msgstr ""
+
+#: ./src/Controller/ReviewsController.php:95
+msgid "Review requested."
+msgstr ""
+
+#: ./src/Controller/ReviewsController.php:119
+msgid "Approved."
+msgstr ""
+
+#: ./src/Controller/ReviewsController.php:122
+msgid "Changes requested."
+msgstr ""
+
+#: ./src/Controller/ReviewsController.php:158
+msgid "Request withdrawn."
+msgstr ""
+
+#: ./src/Controller/StaffingProcessesController.php:19
+#: ./src/Model/Entity/CurriculumItem.php:56
+#: ./src/Service/Search/CoursewareSearch.php:63
+#: ./templates/element/documents/curricula_form_after.php:59
+msgid "Staffing process"
+msgstr ""
+
+#: ./src/Controller/StaffingProcessesController.php:36
+msgid "Who is recruited or selected, what is required of them and how it is checked."
+msgstr ""
+
+#: ./src/Controller/Traits/RevisionsActionsTrait.php:66
+msgid "Revision {0} restored, as a new revision."
+msgstr ""
+
+#: ./src/I18n/Duration.php:28
+msgid "{0} h {1} min"
+msgstr ""
+
+#: ./src/I18n/Duration.php:22
+msgid "{0} minute"
+msgid_plural "{0} minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./src/I18n/Duration.php:25
+msgid "{0} hour"
+msgid_plural "{0} hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./src/Model/Behavior/RevisionsBehavior.php:214
+msgid "Restored revision {0}"
+msgstr ""
+
+#: ./src/Model/Behavior/TranslationStatusBehavior.php:161
+msgid "Current"
+msgstr ""
+
+#: ./src/Model/Behavior/TranslationStatusBehavior.php:162
+msgid "Outdated"
+msgstr ""
+
+#: ./src/Model/Behavior/TranslationStatusBehavior.php:163
+msgid "Needs review"
+msgstr ""
+
+#: ./src/Model/Entity/Publication.php:50
+msgid "Instructor Manual"
+msgstr ""
+
+#: ./src/Model/Entity/Publication.php:51
+msgid "Reference Manual"
+msgstr ""
+
+#: ./src/Model/Entity/Publication.php:52
+msgid "Learner Workbook"
+msgstr ""
+
+#: ./src/Model/Entity/Publication.php:61
+#: ./src/Service/Publications/Publisher.php:143
+#: ./templates/Revisions/index.php:35
+msgid "Draft"
+msgstr ""
+
+#: ./src/Model/Entity/Publication.php:61
+msgid "Official release"
+msgstr ""
+
+#: ./src/Model/Table/AiRunsTable.php:29
+msgid "Done"
+msgstr ""
+
+#: ./src/Model/Table/AiRunsTable.php:30
+msgid "Error"
+msgstr ""
+
+#: ./src/Model/Table/AiRunsTable.php:31
+msgid "Refused"
+msgstr ""
+
+#: ./src/Model/Table/AiRunsTable.php:32
+#: ./templates/Admin/Ai/settings.php:19
+msgid "Off"
+msgstr ""
+
+#: ./src/Model/Table/AttachmentsTable.php:90
+msgid "The file did not arrive. Try again, or try a smaller file."
+msgstr ""
+
+#: ./src/Model/Table/AttachmentsTable.php:96
+msgid "The file is larger than {0} MB."
+msgstr ""
+
+#: ./src/Model/Table/AttachmentsTable.php:103
+msgid "Files of this type ({0}) cannot be attached."
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:82
+#: ./templates/Search/index.php:24
+msgid "Competency area"
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:83
+#: ./templates/Search/index.php:25
+msgid "General competency"
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:84
+#: ./templates/Search/index.php:26
+msgid "Specific competency"
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:85
+#: ./templates/Proposals/view.php:80
+#: ./templates/Search/index.php:27
+#: ./templates/element/documents/learning_objects_form.php:15
+msgid "Sub-competency"
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:170
+#: ./src/Model/Table/CompetencyTablesTable.php:105
+#: ./src/Model/Table/GlossaryTermsTable.php:76
+msgid "Lower-case letters, digits, hyphens and dots."
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:173
+#: ./src/Model/Table/CompetenciesTable.php:175
+msgid "A label is required."
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:176
+msgid "Choose a verb."
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:177
+msgid "Write what the person does, after the verb."
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:197
+#: ./src/Model/Table/CompetencyTablesTable.php:128
+#: ./src/Model/Table/GlossaryTermsTable.php:96
+#: ./src/Model/Table/UnitsTable.php:59
+#: ./src/Model/Table/VerbsTable.php:88
+msgid "This key is already used."
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:203
+#: ./src/Model/Table/CompetenciesTable.php:212
+msgid "A {0} goes under a {1}."
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:207
+msgid "The parent does not exist."
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:211
+msgid "A competency area is at the top of the hierarchy."
+msgstr ""
+
+#: ./src/Model/Table/CompetenciesTable.php:223
+msgid "A competency with competencies under it cannot change level."
+msgstr ""
+
+#: ./src/Model/Table/CompetencyTableItemsTable.php:46
+#: ./src/Model/Table/CoveredCompetenciesTable.php:38
+msgid "Choose an environment."
+msgstr ""
+
+#: ./src/Model/Table/CoursesTable.php:145
+msgid "A course code is required."
+msgstr ""
+
+#: ./src/Model/Table/CoursesTable.php:148
+#: ./src/Model/Table/LearningActivitiesTable.php:127
+msgid "Minutes, as a whole number."
+msgstr ""
+
+#: ./src/Model/Table/CoursesTable.php:159
+msgid "Another course has this code."
+msgstr ""
+
+#: ./src/Model/Table/CoursesTable.php:171
+#: ./src/Model/Table/CurriculaTable.php:133
+msgid "Every group of the outline needs a title."
+msgstr ""
+
+#: ./src/Model/Table/CoursesTable.php:183
+msgid "A course cannot require itself, directly or through its prerequisites."
+msgstr ""
+
+#: ./src/Model/Table/CurriculaTable.php:110
+#: ./src/Model/Table/CurriculaTable.php:121
+msgid "Choose the competency table this curriculum leads to."
+msgstr ""
+
+#: ./src/Model/Table/DocumentsTable.php:128
+msgid "A title is required."
+msgstr ""
+
+#: ./src/Model/Table/DocumentsTable.php:166
+msgid "Choose at least one unit."
+msgstr ""
+
+#: ./src/Model/Table/GlossaryTermsTable.php:71
+msgid "Write the term."
+msgstr ""
+
+#: ./src/Model/Table/LanguagesTable.php:39
+msgid "Use a locale such as en_CA or fr_CA."
+msgstr ""
+
+#: ./src/Model/Table/LanguagesTable.php:51
+msgid "This language already exists."
+msgstr ""
+
+#: ./src/Model/Table/LanguagesTable.php:54
+msgid "The default language must stay active."
+msgstr ""
+
+#: ./src/Model/Table/LearningObjectsTable.php:132
+msgid "Choose the sub-competency this learning object is built around."
+msgstr ""
+
+#: ./src/Model/Table/LearningObjectsTable.php:148
+msgid "A learning object is built around a sub-competency."
+msgstr ""
+
+#: ./src/Model/Table/LookupsTable.php:55
+#: ./templates/Publications/pdf/manual.php:179
+#: ./templates/element/documents/learning_activities_form.php:41
+#: ./templates/element/documents/learning_activities_meta.php:18
+msgid "Learning strategies"
+msgstr ""
+
+#: ./src/Model/Table/LookupsTable.php:56
+#: ./templates/Publications/pdf/manual.php:182
+#: ./templates/element/documents/learning_activities_form.php:60
+#: ./templates/element/documents/learning_activities_meta.php:20
+msgid "Resources"
+msgstr ""
+
+#: ./src/Model/Table/LookupsTable.php:71
+#: ./src/Model/Table/UnitsTable.php:38
+msgid "Use lower-case letters, digits and hyphens."
+msgstr ""
+
+#: ./src/Model/Table/LookupsTable.php:93
+msgid "This key is already used in this list."
+msgstr ""
+
+#: ./src/Model/Table/LookupsTable.php:101
+msgid "The parent must be in the same list."
+msgstr ""
+
+#: ./src/Model/Table/LookupsTable.php:104
+msgid "This list does not allow another level."
+msgstr ""
+
+#: ./src/Model/Table/PerformanceEnvironmentsTable.php:54
+msgid "This code is already used."
+msgstr ""
+
+#: ./src/Model/Table/UnitMembershipsTable.php:49
+msgid "This user is already a member of this unit."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:47
+msgid "Choose a language from the list."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:52
+msgid "Choose a time zone from the list."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:56
+msgid "Choose a role from the list."
+msgstr ""
+
+#: ./src/Model/Table/VerbsTable.php:61
+msgid "Use the domain letter, a hyphen and the verb, such as c-discuss."
+msgstr ""
+
+#: ./src/Model/Table/VerbsTable.php:94
+msgid "Only cognitive verbs have a rank."
+msgstr ""
+
+#: ./src/Model/Table/VerbsTable.php:97
+msgid "Only psychomotor verbs have a complexity."
+msgstr ""
+
+#: ./src/Policy/Roles.php:35
+msgid "Reader"
+msgstr ""
+
+#: ./src/Policy/Roles.php:36
+#: ./src/Policy/Roles.php:48
+msgid "Instructor"
+msgstr ""
+
+#: ./src/Policy/Roles.php:37
+msgid "Competency manager"
+msgstr ""
+
+#: ./src/Policy/Roles.php:38
+msgid "Publisher"
+msgstr ""
+
+#: ./src/Policy/Roles.php:39
+msgid "Administrator"
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:88
+msgid "The assistant reached its limit of {0} tool calls for one message, and answered with what it had found."
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:92
+msgid "The assistant reached its limit of {0} steps for one message and stopped. Ask again, more narrowly."
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:93
+msgid "The assistant reached its time limit for one message and stopped. Ask again, more narrowly."
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:94
+msgid "This conversation has reached its length limit. Start a new conversation to go on."
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:95
+msgid "What the assistant read for this message is too long to send. Ask again, more narrowly."
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:108
+msgid "Searched the courseware"
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:109
+msgid "Read a document"
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:110
+msgid "Looked in the competency hierarchy"
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:111
+msgid "Looked for similar competencies"
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:112
+msgid "Read a competency table"
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:113
+msgid "Worked out the coverage of a curriculum"
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:114
+msgid "Read the manual"
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:115
+msgid "Proposed new learning objects"
+msgstr ""
+
+#: ./src/Service/Assistant/Assistant.php:116
+msgid "Proposed changes"
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:70
+#: ./templates/Reviews/index.php:31
+msgid "To review"
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:71
+msgid "Accepted"
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:72
+msgid "Edited and saved"
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:73
+msgid "Discarded"
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:85
+#: ./templates/CompetencyTables/form.php:45
+#: ./templates/CompetencyTables/form.php:55
+#: ./templates/Documents/form.php:51
+#: ./templates/Publications/pdf/manual.php:139
+#: ./templates/Publications/view.php:80
+msgid "Title"
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:271
+msgid "Proposed by the assistant"
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:286
+#: ./src/Service/Reviews/Reviews.php:511
+msgid "The document no longer exists."
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:289
+msgid "You may not edit this document."
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:294
+msgid "Someone is editing this document. Try again when they are done, or edit the proposal."
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:297
+#: ./templates/Proposals/view.php:93
+msgid "The document has changed since this was proposed. Edit the proposal to see both."
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:305
+msgid "It could not be saved: {0}"
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:305
+msgid "check it in the form."
+msgstr ""
+
+#: ./src/Service/Assistant/Proposals.php:383
+msgid "Choose the unit it belongs to."
+msgstr ""
+
+#: ./src/Service/Competencies/BranchDrafter.php:58
+msgid "At the top (new competency areas)"
+msgstr ""
+
+#: ./src/Service/Competencies/BranchDrafter.php:252
+msgid "Drafted with AI"
+msgstr ""
+
+#: ./src/Service/Competencies/BranchDrafter.php:256
+msgid "not valid"
+msgstr ""
+
+#: ./src/Service/Competencies/EnvironmentGuideline.php:47
+msgid "A cognitive verb is usually demonstrated at X or A."
+msgstr ""
+
+#: ./src/Service/Competencies/EnvironmentGuideline.php:48
+msgid "A psychomotor verb is usually demonstrated at S, O or P."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:66
+msgid "The file is not valid JSON: {0}"
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:82
+msgid "The file holds no competencies."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:92
+msgid "Line {0}"
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:97
+msgid "{0}: the parent \"{1}\" is neither earlier in the file nor in the hierarchy."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:103
+msgid "{0}: \"{1}\" cannot have competencies under it."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:107
+msgid "{0}: a {1} cannot go there."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:113
+msgid "{0}: \"{1}\" has no text."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:116
+msgid "{0}: unknown verb \"{1}\"."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:119
+msgid "{0}: \"{1}\" exists at another level."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:175
+msgid "Imported"
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:181
+msgid "The import failed and nothing was changed: {0}"
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:239
+msgid "The JSON file needs a \"competencies\" list."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:250
+msgid "{0}: every competency needs a \"key\"."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:258
+msgid "{0}: \"{1}\" is not an active language."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:281
+msgid "The CSV file needs a header row with at least the columns key and parent."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:291
+msgid "Column {0}: \"{1}\" is not an active language."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:313
+msgid "Line {0}: no key."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:332
+msgid "\"{0}\": a key is lower-case letters, digits, hyphens and dots."
+msgstr ""
+
+#: ./src/Service/Competencies/HierarchyImporter.php:337
+msgid "\"{0}\" appears twice in the file."
+msgstr ""
+
+#: ./src/Service/Competencies/ReferenceDataset.php:36
+#: ./src/Service/Competencies/ReferenceDataset.php:71
+#: ./src/Service/Competencies/ReferenceDataset.php:168
+#: ./src/Service/Competencies/ReferenceDataset.php:218
+#: ./src/Service/Competencies/ReferenceDataset.php:258
+#: ./src/Service/Competencies/ReferenceDataset.php:315
+msgid "Reference dataset"
+msgstr ""
+
+#: ./src/Service/Content/Markdown.php:96
+msgid "missing attachment: {0}"
+msgstr ""
+
+#: ./src/Service/Curricula/Coverage.php:93
+msgid "Covered"
+msgstr ""
+
+#: ./src/Service/Curricula/Coverage.php:94
+msgid "Partly covered"
+msgstr ""
+
+#: ./src/Service/Curricula/Coverage.php:95
+msgid "Not covered"
+msgstr ""
+
+#: ./src/Service/Curricula/Coverage.php:96
+msgid "Not applicable"
+msgstr ""
+
+#: ./src/Service/Help/Figures.php:163
+#: ./src/Service/Help/Figures.php:186
+msgid "Diagram missing: {0}"
+msgstr ""
+
+#: ./src/Service/Help/HelpSections.php:33
+msgid "Start here"
+msgstr ""
+
+#: ./src/Service/Help/HelpSections.php:34
+msgid "Using lo-cms"
+msgstr ""
+
+#: ./src/Service/Help/HelpSections.php:35
+#: ./templates/layout/default.php:33
+msgid "Competencies"
+msgstr ""
+
+#: ./src/Service/Help/HelpSections.php:36
+#: ./templates/layout/default.php:43
+msgid "Courseware"
+msgstr ""
+
+#: ./src/Service/Help/HelpSections.php:39
+#: ./templates/Admin/Dashboard/index.php:45
+#: ./templates/Admin/Publications/settings.php:9
+#: ./templates/Admin/Publications/settings.php:16
+#: ./templates/element/documents/courses_publications.php:20
+msgid "Publications"
+msgstr ""
+
+#: ./src/Service/Help/HelpSections.php:40
+#: ./templates/Admin/Crud/form.php:28
+#: ./templates/Admin/Dashboard/index.php:7
+#: ./templates/Admin/Dashboard/index.php:18
+#: ./templates/Admin/Publications/settings.php:13
+#: ./templates/layout/default.php:69
+msgid "Administration"
+msgstr ""
+
+#: ./src/Service/Help/HelpSections.php:41
+msgid "Other"
+msgstr ""
+
+#: ./src/Service/Publications/ManualContent.php:94
+msgid "The title of the group “{0}” is not translated."
+msgstr ""
+
+#: ./src/Service/Publications/ManualContent.php:182
+msgid "{0} “{1}” has never been approved; its latest revision is printed."
+msgstr ""
+
+#: ./src/Service/Publications/ManualContent.php:184
+msgid "{0} “{1}”: revision {2} is not approved; the approved revision {3} is printed."
+msgstr ""
+
+#: ./src/Service/Publications/ManualContent.php:204
+msgid "{0} “{1}” is not translated into {2}; its reference text is used."
+msgstr ""
+
+#: ./src/Service/Publications/ManualContent.php:206
+msgid "{0} “{1}”: the translation is outdated."
+msgstr ""
+
+#: ./src/Service/Publications/ManualContent.php:208
+msgid "{0} “{1}”: the machine translation has not been reviewed."
+msgstr ""
+
+#: ./src/Service/Publications/ManualContent.php:211
+msgid "{0} “{1}” is retired."
+msgstr ""
+
+#: ./src/Service/Publications/Publisher.php:123
+msgid "The copyright and licence page is not translated into {0}."
+msgstr ""
+
+#: ./src/Service/Publications/Publisher.php:142
+msgid "Page {0} of {1}"
+msgstr ""
+
+#: ./src/Service/Reviews/ReviewNotices.php:34
+msgid "Review requested: {0}"
+msgstr ""
+
+#: ./src/Service/Reviews/ReviewNotices.php:35
+msgid "{0} asks you to review “{1}”."
+msgstr ""
+
+#: ./src/Service/Reviews/ReviewNotices.php:49
+msgid "Approved: {0}"
+msgstr ""
+
+#: ./src/Service/Reviews/ReviewNotices.php:49
+msgid "Changes requested: {0}"
+msgstr ""
+
+#: ./src/Service/Reviews/ReviewNotices.php:51
+msgid "{0} approved revision {1} of “{2}”."
+msgstr ""
+
+#: ./src/Service/Reviews/ReviewNotices.php:52
+msgid "{0} asks for changes to “{1}”."
+msgstr ""
+
+#: ./src/Service/Reviews/ReviewNotices.php:67
+msgid "New comment: {0}"
+msgstr ""
+
+#: ./src/Service/Reviews/ReviewNotices.php:68
+msgid "{0} commented on the review of “{1}”:"
+msgstr ""
+
+#: ./src/Service/Reviews/ReviewNotices.php:103
+msgid "Open the review: {0}"
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:62
+msgid "Review requested"
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:63
+#: ./templates/element/review_state.php:20
+msgid "Approved"
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:64
+msgid "Changes requested"
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:65
+msgid "Request withdrawn"
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:166
+msgid "Only those who may edit a document can ask for its review."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:170
+msgid "A review is already open for this document."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:173
+msgid "Save the document first."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:176
+msgid "This revision is already approved."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:179
+msgid "This person cannot review the document."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:279
+msgid "A newer revision was saved since you opened the review. Read it, then decide."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:297
+msgid "Say what should change."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:312
+#: ./src/Service/Reviews/Reviews.php:454
+msgid "This review is closed."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:316
+msgid "Only those who may edit the document can withdraw the request."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:336
+msgid "You cannot take part in this review."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:339
+msgid "Write a comment first."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:457
+msgid "You cannot decide this review: it needs another instructor of its units, or a publisher, who has not edited it since its last approval."
+msgstr ""
+
+#: ./src/Service/Reviews/Reviews.php:505
+msgid "This kind of record is not reviewed."
+msgstr ""
+
+#: ./src/View/Helper/CompetencyHelper.php:37
+#: ./src/View/Helper/ContentHelper.php:83
+#: ./src/View/Helper/UiHelper.php:75
+msgid "Not translated yet; shown in its reference language."
+msgstr ""
+
+#: ./src/View/Helper/CompetencyHelper.php:38
+#: ./src/View/Helper/ContentHelper.php:84
+#: ./src/View/Helper/UiHelper.php:76
+msgid "untranslated"
+msgstr ""
+
+#: ./src/View/Helper/ContentHelper.php:100
+msgid "The reference text changed since this translation was made."
+msgstr ""
+
+#: ./src/View/Helper/ContentHelper.php:100
+msgid "Translation outdated"
+msgstr ""
+
+#: ./src/View/Helper/ContentHelper.php:102
+msgid "Produced by a model; a person has not reviewed it yet."
+msgstr ""
+
+#: ./src/View/Helper/ContentHelper.php:102
+msgid "Translation needs review"
+msgstr ""
+
+#: ./src/View/Helper/UiHelper.php:91
+#: ./templates/Reviews/view.php:36
+#: ./templates/Revisions/compare.php:14
+msgid "Yes"
+msgstr ""
+
+#: ./src/View/Helper/UiHelper.php:92
+#: ./templates/Reviews/view.php:36
+#: ./templates/Revisions/compare.php:14
+msgid "No"
+msgstr ""
+
+#: ./src/View/Helper/UiHelper.php:112
+#: ./templates/Documents/form.php:109
+msgid "Translation: {0}"
+msgstr ""
+
+#: ./src/View/Helper/UiHelper.php:144
+msgid "Help: {0}"
+msgstr ""
+
+#: ./templates/Account/edit.php:9
+#: ./templates/Account/edit.php:11
+#: ./templates/layout/default.php:107
+msgid "My account"
+msgstr ""
+
+#: ./templates/Account/edit.php:16
+#: ./templates/element/Admin/user_fields.php:11
+msgid "First name"
+msgstr ""
+
+#: ./templates/Account/edit.php:17
+#: ./templates/element/Admin/user_fields.php:12
+msgid "Last name"
+msgstr ""
+
+#: ./templates/Account/edit.php:19
+#: ./templates/element/Admin/user_fields.php:10
+msgid "Email"
+msgstr ""
+
+#: ./templates/Account/edit.php:20
+#: ./templates/element/Admin/user_fields.php:13
+msgid "(as chosen in the page header)"
+msgstr ""
+
+#: ./templates/Account/edit.php:21
+#: ./templates/element/Admin/user_fields.php:14
+msgid "Time zone"
+msgstr ""
+
+#: ./templates/Account/edit.php:21
+#: ./templates/element/Admin/user_fields.php:14
+msgid "(UTC)"
+msgstr ""
+
+#: ./templates/Account/edit.php:22
+#: ./templates/Admin/Ai/settings.php:80
+#: ./templates/Admin/Crud/form.php:56
+#: ./templates/Admin/Publications/settings.php:37
+#: ./templates/Admin/Users/edit.php:28
+#: ./templates/Competencies/form.php:103
+#: ./templates/CompetencyTables/form.php:90
+#: ./templates/Documents/form.php:197
+msgid "Save"
+msgstr ""
+
+#: ./templates/Account/edit.php:28
+#: ./templates/Admin/Users/edit.php:36
+msgid "Two-factor authentication"
+msgstr ""
+
+#: ./templates/Account/edit.php:30
+msgid "Two-factor authentication is set up for your account."
+msgstr ""
+
+#: ./templates/Account/edit.php:32
+msgid "Your role requires two-factor authentication. You will set it up at your next sign-in."
+msgstr ""
+
+#: ./templates/Account/edit.php:34
+msgid "Two-factor authentication is optional for your role. Ask an administrator if you want to use it."
+msgstr ""
+
+#: ./templates/Account/edit.php:40
+msgid "Role and units"
+msgstr ""
+
+#: ./templates/Account/edit.php:44
+msgid "Instructor in {0}"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:8
+#: ./templates/Admin/Ai/runs.php:10
+msgid "AI run log"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:15
+msgid "{0} calls, {1} tokens in, {2} tokens out"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:22
+#: ./templates/Admin/AuditLogs/view.php:12
+#: ./templates/Revisions/index.php:25
+#: ./templates/element/audit_table.php:11
+msgid "When"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:23
+#: ./templates/Admin/AuditLogs/view.php:13
+#: ./templates/Revisions/index.php:26
+#: ./templates/element/audit_table.php:12
+msgid "Who"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:24
+msgid "Task"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:25
+msgid "Model"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:26
+msgid "Tokens in / out"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:27
+msgid "Latency"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:28
+msgid "Outcome"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:37
+msgid "{0} / {1}"
+msgstr ""
+
+#: ./templates/Admin/Ai/runs.php:38
+msgid "{0} ms"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:11
+#: ./templates/Admin/Ai/settings.php:25
+#: ./templates/Admin/Dashboard/index.php:37
+msgid "AI assistance"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:12
+msgid "(not used)"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:12
+msgid "Anthropic"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:12
+msgid "OpenAI-compatible (OpenRouter, local models, …)"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:14
+msgid "Translation"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:15
+msgid "Drafting"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:16
+msgid "Analysis"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:17
+#: ./templates/element/assistant_panel.php:27
+#: ./templates/layout/default.php:63
+#: ./templates/layout/default.php:64
+msgid "Assistant"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:19
+msgid "(from the environment, else off)"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:21
+#: ./templates/Admin/Ai/settings.php:36
+msgid "Connection {0}"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:26
+msgid "Run log"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:28
+msgid "lo-cms works without AI. When a model is connected, it proposes; a person reviews, edits and saves. Fields left blank fall back to the server's environment."
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:30
+msgid "Connections"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:37
+msgid "active: {0}"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:40
+msgid "Provider type"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:41
+msgid "Endpoint"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:41
+msgid "Blank for Anthropic's API. For OpenAI-compatible services, the base URL ending in /v1."
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:42
+msgid "API key"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:42
+msgid "A key is stored. Leave blank to keep it."
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:42
+msgid "Stored encrypted."
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:44
+msgid "Remove the stored key"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:46
+msgid "Default model"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:52
+msgid "Tasks"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:56
+msgid "Category"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:57
+msgid "Connection"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:58
+msgid "Model override"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:59
+msgid "Timeout (s)"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:60
+msgid "Max output tokens"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:61
+msgid "Max input characters"
+msgstr ""
+
+#: ./templates/Admin/Ai/settings.php:62
+msgid "Content that may be sent"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/index.php:7
+#: ./templates/Admin/AuditLogs/index.php:9
+#: ./templates/Admin/Dashboard/index.php:53
+msgid "Audit log"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/index.php:11
+msgid "Record type"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/index.php:11
+#: ./templates/Admin/AuditLogs/index.php:13
+msgid "(all)"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/index.php:12
+msgid "Record id"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/index.php:13
+#: ./templates/Admin/AuditLogs/view.php:15
+msgid "Action"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/index.php:13
+#: ./templates/element/audit_table.php:6
+msgid "created"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/index.php:13
+#: ./templates/element/audit_table.php:6
+msgid "updated"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/index.php:13
+#: ./templates/element/audit_table.php:6
+msgid "deleted"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/index.php:14
+msgid "Filter"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/view.php:7
+#: ./templates/Admin/AuditLogs/view.php:10
+msgid "Audit entry"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/view.php:13
+#: ./templates/element/audit_table.php:21
+msgid "system"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/view.php:14
+msgid "Record"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/view.php:14
+msgid "{0} #{1}"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/view.php:18
+#: ./templates/Revisions/compare.php:30
+msgid "Field"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/view.php:18
+msgid "Before"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/view.php:18
+msgid "After"
+msgstr ""
+
+#: ./templates/Admin/AuditLogs/view.php:25
+msgid "Back to the audit log"
+msgstr ""
+
+#: ./templates/Admin/Crud/form.php:15
+#: ./templates/Competencies/form.php:22
+msgid "New {0}"
+msgstr ""
+
+#: ./templates/Admin/Crud/form.php:15
+#: ./templates/Competencies/form.php:22
+msgid "Edit {0}"
+msgstr ""
+
+#: ./templates/Admin/Crud/form.php:26
+#: ./templates/Admin/Publications/settings.php:11
+#: ./templates/Competencies/draft_branch.php:23
+#: ./templates/Competencies/form.php:34
+#: ./templates/Competencies/import.php:11
+#: ./templates/Competencies/view.php:20
+#: ./templates/CompetencyTables/form.php:29
+#: ./templates/CompetencyTables/view.php:20
+#: ./templates/Documents/form.php:61
+#: ./templates/Documents/view.php:32
+#: ./templates/Help/view.php:31
+#: ./templates/Proposals/view.php:27
+#: ./templates/Publications/view.php:28
+#: ./templates/Reviews/view.php:46
+#: ./templates/Revisions/compare.php:16
+#: ./templates/Revisions/index.php:14
+msgid "Breadcrumb"
+msgstr ""
+
+#: ./templates/Admin/Crud/form.php:35
+#: ./templates/Competencies/form.php:45
+#: ./templates/CompetencyTables/form.php:37
+#: ./templates/Documents/form.php:72
+msgid "{0} is editing this record. You can read it, but your changes cannot be saved until they finish."
+msgstr ""
+
+#: ./templates/Admin/Crud/form.php:50
+#: ./templates/Competencies/form.php:94
+#: ./templates/CompetencyTables/form.php:53
+#: ./templates/Documents/view.php:157
+msgid "Translations"
+msgstr ""
+
+#: ./templates/Admin/Crud/form.php:57
+#: ./templates/Admin/Users/add.php:19
+#: ./templates/Admin/Users/edit.php:29
+#: ./templates/Competencies/form.php:104
+#: ./templates/CompetencyTables/form.php:91
+#: ./templates/Documents/form.php:201
+msgid "Cancel"
+msgstr ""
+
+#: ./templates/Admin/Crud/index.php:21
+#: ./templates/element/documents/competency_sources_form_after.php:17
+#: ./templates/element/documents/courses_form_after.php:78
+#: ./templates/element/documents/courses_form_after.php:90
+#: ./templates/element/documents/courses_form_after.php:102
+#: ./templates/element/documents/curricula_form_after.php:75
+#: ./templates/element/documents/curricula_form_after.php:88
+#: ./templates/element/documents/ordered_list.php:35
+msgid "Add"
+msgstr ""
+
+#: ./templates/Admin/Crud/index.php:31
+#: ./templates/Revisions/index.php:28
+#: ./templates/element/competency_rows.php:56
+#: ./templates/element/documents/courses_publications.php:45
+msgid "Actions"
+msgstr ""
+
+#: ./templates/Admin/Crud/index.php:54
+#: ./templates/Competencies/view.php:37
+#: ./templates/CompetencyTables/view.php:34
+#: ./templates/Documents/form.php:67
+#: ./templates/Documents/view.php:51
+#: ./templates/Proposals/view.php:123
+msgid "Edit"
+msgstr ""
+
+#: ./templates/Admin/Crud/index.php:55
+#: ./templates/Competencies/view.php:103
+#: ./templates/Documents/view.php:54
+#: ./templates/element/assistant_panel.php:12
+msgid "Delete"
+msgstr ""
+
+#: ./templates/Admin/Crud/index.php:55
+msgid "Delete this {0}? A record in use is retired instead."
+msgstr ""
+
+#: ./templates/Admin/Dashboard/index.php:9
+#: ./templates/Admin/Users/index.php:7
+#: ./templates/Admin/Users/index.php:10
+msgid "Users"
+msgstr ""
+
+#: ./templates/Admin/Dashboard/index.php:58
+msgid "Recent changes"
+msgstr ""
+
+#: ./templates/Admin/Publications/settings.php:18
+msgid "Copyright and licence page"
+msgstr ""
+
+#: ./templates/Admin/Publications/settings.php:19
+msgid "Printed after the cover of every manual, in the manual's language (Markdown). Leave empty for no such page."
+msgstr ""
+
+#: ./templates/Admin/Users/add.php:9
+#: ./templates/Admin/Users/add.php:11
+#: ./templates/Admin/Users/index.php:11
+msgid "Invite a user"
+msgstr ""
+
+#: ./templates/Admin/Users/add.php:12
+msgid "The user receives an email with a link to choose a password. The link is valid for seven days."
+msgstr ""
+
+#: ./templates/Admin/Users/add.php:16
+#: ./templates/Admin/Users/edit.php:17
+#: ./templates/Admin/Users/index.php:18
+msgid "Role"
+msgstr ""
+
+#: ./templates/Admin/Users/add.php:18
+msgid "Invite"
+msgstr ""
+
+#: ./templates/Admin/Users/edit.php:9
+#: ./templates/Admin/Users/edit.php:12
+msgid "Edit user {0}"
+msgstr ""
+
+#: ./templates/Admin/Users/edit.php:17
+msgid "You cannot change your own role."
+msgstr ""
+
+#: ./templates/Admin/Users/edit.php:19
+msgid "Instructor in these units"
+msgstr ""
+
+#: ./templates/Admin/Users/edit.php:24
+msgid "Instructors read everything in their units and create and edit courseware there."
+msgstr ""
+
+#: ./templates/Admin/Users/edit.php:26
+msgid "Active (may sign in)"
+msgstr ""
+
+#: ./templates/Admin/Users/edit.php:37
+msgid "Set up."
+msgstr ""
+
+#: ./templates/Admin/Users/edit.php:37
+msgid "Not set up."
+msgstr ""
+
+#: ./templates/Admin/Users/edit.php:39
+msgid "Reset two-factor authentication"
+msgstr ""
+
+#: ./templates/Admin/Users/edit.php:39
+msgid "The user will have to set up two-factor authentication again at next sign-in. Continue?"
+msgstr ""
+
+#: ./templates/Admin/Users/index.php:16
+#: ./templates/element/Admin/user_fields.php:9
+msgid "Username"
+msgstr ""
+
+#: ./templates/Admin/Users/index.php:20
+msgid "Two-factor"
+msgstr ""
+
+#: ./templates/Admin/Users/index.php:22
+msgid "Last sign-in"
+msgstr ""
+
+#: ./templates/Admin/Users/index.php:27
+msgid "superuser"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:19
+#: ./templates/Competencies/draft_branch.php:26
+#: ./templates/Competencies/draft_branch.php:29
+#: ./templates/Competencies/index.php:23
+msgid "Draft a branch with AI"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:32
+msgid "From material your organization owns (a job description, an occupational standard, an old course outline), a model proposes areas, general, specific and sub-competencies, using those that already exist. You review the draft before anything is added."
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:37
+msgid "Material"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:40
+msgid "Paste the text. What you paste is sent to the AI service your administrators chose."
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:42
+msgid "Or a text file"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:44
+msgid "Where the branch goes"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:45
+msgid "Language of the competencies"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:48
+msgid "Draft the branch"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:51
+msgid "Check each competency: keep it or leave it out, and correct its text or verb. A competency left out leaves out what is under it. Those already in the hierarchy are used as they are."
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:52
+msgid "Goes {0}, in {1}."
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:55
+msgid "Nothing was added"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:86
+msgid "Already in the hierarchy: used as it is."
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:90
+msgid "Keep this competency"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:92
+msgid "new"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:105
+msgid "What the person does, after the verb"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:109
+msgid "Similar sub-competencies already exist:"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:117
+#: ./templates/Competencies/form.php:32
+#: ./templates/Competencies/form.php:88
+msgid "Label"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:125
+msgid "Add the competencies kept"
+msgstr ""
+
+#: ./templates/Competencies/draft_branch.php:126
+#: ./templates/Search/index.php:57
+msgid "Start over"
+msgstr ""
+
+#: ./templates/Competencies/form.php:32
+#: ./templates/Competencies/form.php:70
+msgid "Body"
+msgstr ""
+
+#: ./templates/Competencies/form.php:51
+msgid "Similar sub-competencies already exist"
+msgstr ""
+
+#: ./templates/Competencies/form.php:52
+msgid "One competency, written once, used everywhere: if one of these says the same thing, use it instead."
+msgstr ""
+
+#: ./templates/Competencies/form.php:70
+msgid "What the person does, written to follow the verb: \"the classes of fire\"."
+msgstr ""
+
+#: ./templates/Competencies/form.php:72
+msgid "Similar sub-competencies"
+msgstr ""
+
+#: ./templates/Competencies/form.php:80
+#: ./templates/CompetencyTables/view.php:96
+msgid "Checking…"
+msgstr ""
+
+#: ./templates/Competencies/form.php:80
+msgid "The statement looks sound."
+msgstr ""
+
+#: ./templates/Competencies/form.php:81
+msgid "Use this suggestion"
+msgstr ""
+
+#: ./templates/Competencies/form.php:82
+msgid "Check the statement"
+msgstr ""
+
+#: ./templates/Competencies/form.php:91
+msgid "Stable identifier used by imports. Leave blank to generate one."
+msgstr ""
+
+#: ./templates/Competencies/form.php:98
+#: ./templates/CompetencyTables/form.php:88
+#: ./templates/Documents/form.php:190
+msgid "Comment for the history (optional)"
+msgstr ""
+
+#: ./templates/Competencies/form.php:103
+msgid "Create it anyway"
+msgstr ""
+
+#: ./templates/Competencies/import.php:9
+#: ./templates/Competencies/import.php:14
+#: ./templates/Competencies/import.php:17
+msgid "Import competencies"
+msgstr ""
+
+#: ./templates/Competencies/import.php:18
+msgid "A JSON or CSV file. Competencies are matched by key: existing ones are updated, new ones added; nothing is deleted. Check the file first."
+msgstr ""
+
+#: ./templates/Competencies/import.php:23
+msgid "The file cannot be imported"
+msgstr ""
+
+#: ./templates/Competencies/import.php:30
+msgid "{0} is ready: {1} competencies to add, {2} to update or leave as they are."
+msgstr ""
+
+#: ./templates/Competencies/import.php:33
+#: ./templates/Competencies/index.php:25
+msgid "Import"
+msgstr ""
+
+#: ./templates/Competencies/import.php:40
+#: ./templates/Documents/view.php:142
+msgid "File"
+msgstr ""
+
+#: ./templates/Competencies/import.php:41
+msgid "Check the file"
+msgstr ""
+
+#: ./templates/Competencies/index.php:26
+msgid "Add a competency area"
+msgstr ""
+
+#: ./templates/Competencies/index.php:33
+msgid "Search the hierarchy"
+msgstr ""
+
+#: ./templates/Competencies/index.php:38
+msgid "Show retired competencies"
+msgstr ""
+
+#: ./templates/Competencies/index.php:40
+#: ./templates/Documents/index.php:49
+#: ./templates/Home/index.php:22
+#: ./templates/Home/index.php:24
+#: ./templates/Search/index.php:19
+#: ./templates/Search/index.php:40
+#: ./templates/Search/index.php:53
+#: ./templates/element/help/search_form.php:16
+#: ./templates/layout/default.php:58
+msgid "Search"
+msgstr ""
+
+#: ./templates/Competencies/index.php:55
+msgid "The whole hierarchy"
+msgstr ""
+
+#: ./templates/Competencies/index.php:57
+msgid "The hierarchy is empty."
+msgstr ""
+
+#: ./templates/Competencies/index.php:58
+msgid "Add a competency area, or import a hierarchy."
+msgstr ""
+
+#: ./templates/Competencies/index.php:71
+msgid "Add under {0}"
+msgstr ""
+
+#: ./templates/Competencies/index.php:71
+msgid "Add under this competency"
+msgstr ""
+
+#: ./templates/Competencies/index.php:73
+#: ./templates/element/competency_rows.php:38
+#: ./templates/element/documents/courses_form_after.php:29
+#: ./templates/element/documents/curricula_form_after.php:29
+#: ./templates/element/documents/ordered_list.php:21
+msgid "Move up"
+msgstr ""
+
+#: ./templates/Competencies/index.php:74
+#: ./templates/element/competency_rows.php:39
+#: ./templates/element/documents/courses_form_after.php:30
+#: ./templates/element/documents/curricula_form_after.php:30
+#: ./templates/element/documents/ordered_list.php:22
+msgid "Move down"
+msgstr ""
+
+#: ./templates/Competencies/index.php:44
+msgid "{0} competency matches"
+msgid_plural "{0} competencies match"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/Competencies/view.php:39
+#: ./templates/element/competency_rows.php:81
+msgid "Add {0}"
+msgstr ""
+
+#: ./templates/Competencies/view.php:41
+#: ./templates/CompetencyTables/view.php:35
+#: ./templates/Documents/view.php:52
+msgid "Retire"
+msgstr ""
+
+#: ./templates/Competencies/view.php:41
+#: ./templates/CompetencyTables/view.php:35
+#: ./templates/Documents/view.php:52
+msgid "Bring back"
+msgstr ""
+
+#: ./templates/Competencies/view.php:41
+msgid "Retire this competency? It stays wherever it is used, but is no longer offered."
+msgstr ""
+
+#: ./templates/Competencies/view.php:57
+#: ./templates/CompetencyTables/view.php:45
+#: ./templates/Documents/view.php:175
+#: ./templates/Reviews/view.php:58
+#: ./templates/Revisions/compare.php:19
+#: ./templates/Revisions/index.php:17
+#: ./templates/Revisions/index.php:20
+msgid "History"
+msgstr ""
+
+#: ./templates/Competencies/view.php:62
+msgid "Under this competency"
+msgstr ""
+
+#: ./templates/Competencies/view.php:64
+msgid "Nothing yet."
+msgstr ""
+
+#: ./templates/Competencies/view.php:74
+msgid "Referenced by"
+msgstr ""
+
+#: ./templates/Competencies/view.php:77
+msgid "No competency table lists it."
+msgstr ""
+
+#: ./templates/Competencies/view.php:103
+msgid "Delete this competency? Nothing uses it; its history is kept."
+msgstr ""
+
+#: ./templates/Competencies/view.php:58
+#: ./templates/CompetencyTables/view.php:46
+#: ./templates/Documents/view.php:176
+msgid "{0} revision"
+msgid_plural "{0} revisions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/CompetencyTables/form.php:18
+#: ./templates/CompetencyTables/index.php:14
+msgid "New competency table"
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:18
+msgid "Edit competency table"
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:46
+#: ./templates/CompetencyTables/form.php:56
+msgid "Job or role"
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:47
+#: ./templates/CompetencyTables/view.php:42
+msgid "Owner"
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:47
+msgid "Who needs the job done: the client of the training."
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:62
+msgid "Competencies for this job"
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:65
+#: ./templates/element/documents/curricula_form_after.php:112
+msgid "Drafting…"
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:66
+msgid "{0} rows drafted. Check each one, then save."
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:67
+msgid "Competencies the hierarchy lacks for this job:"
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:68
+#: ./templates/element/documents/curricula_form_after.php:113
+msgid "The draft could not be made. Try again."
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:72
+msgid "Replace the rows with the draft? (Nothing is saved until you save.)"
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:73
+msgid "Draft the rows from the description"
+msgstr ""
+
+#: ./templates/CompetencyTables/form.php:83
+msgid "Add to the table"
+msgstr ""
+
+#: ./templates/CompetencyTables/index.php:17
+msgid "What each job or role requires: competencies from the hierarchy, each at the environment where the person must demonstrate it."
+msgstr ""
+
+#: ./templates/CompetencyTables/index.php:19
+msgid "Hide retired tables"
+msgstr ""
+
+#: ./templates/CompetencyTables/index.php:21
+msgid "Show retired tables"
+msgstr ""
+
+#: ./templates/CompetencyTables/index.php:39
+msgid "No competency tables yet."
+msgstr ""
+
+#: ./templates/CompetencyTables/index.php:32
+msgid "{0} competency"
+msgid_plural "{0} competencies"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/CompetencyTables/view.php:51
+msgid "Display"
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:52
+msgid "Grouped"
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:53
+msgid "In order"
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:63
+#: ./templates/element/competency_rows.php:65
+#: ./templates/element/documents/competency_sources_meta.php:20
+msgid "No competencies yet."
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:66
+#: ./templates/element/competency_rows.php:54
+#: ./templates/element/documents/curricula_after.php:103
+#: ./templates/element/documents/curricula_form_after.php:115
+#: ./templates/element/documents/reference_documents_meta.php:9
+msgid "Competency"
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:66
+#: ./templates/element/competency_rows.php:36
+#: ./templates/element/competency_rows.php:55
+#: ./templates/element/documents/learning_activities_form.php:26
+#: ./templates/element/documents/learning_activities_meta.php:14
+msgid "Environment"
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:96
+msgid "Every environment fits."
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:97
+msgid "Row {0}"
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:97
+msgid "Suggested: {0}"
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:98
+msgid "Check the environments"
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:108
+msgid "Curricula leading to this table"
+msgstr ""
+
+#: ./templates/CompetencyTables/view.php:57
+msgid "{0} row differs from the environment guideline."
+msgid_plural "{0} rows differ from the environment guideline."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/Documents/form.php:28
+#: ./templates/Documents/index.php:24
+msgid "New: {0}"
+msgstr ""
+
+#: ./templates/Documents/form.php:28
+msgid "Edit: {0}"
+msgstr ""
+
+#: ./templates/Documents/form.php:41
+#: ./templates/element/documents/courses_after.php:111
+msgid "Working…"
+msgstr ""
+
+#: ./templates/Documents/form.php:42
+msgid "Filled in by a model: read it before saving."
+msgstr ""
+
+#: ./templates/Documents/form.php:67
+msgid "New"
+msgstr ""
+
+#: ./templates/Documents/form.php:76
+msgid "You are editing the draft (revision {0}). Save publishes it; Save draft keeps it as a draft."
+msgstr ""
+
+#: ./templates/Documents/form.php:79
+msgid "A draft (revision {0}, {1}) is newer than the published version shown here."
+msgstr ""
+
+#: ./templates/Documents/form.php:80
+#: ./templates/Documents/view.php:63
+msgid "Continue the draft"
+msgstr ""
+
+#: ./templates/Documents/form.php:87
+msgid "The form holds what the assistant proposed. Check it and save: the proposal is then marked edited. Leave without saving to keep it to review."
+msgstr ""
+
+#: ./templates/Documents/form.php:88
+#: ./templates/Proposals/view.php:75
+msgid "Why: {0}"
+msgstr ""
+
+#: ./templates/Documents/form.php:90
+msgid "The document has changed since this was proposed: the proposed text replaces the newer text. Compare them in its history before you save."
+msgstr ""
+
+#: ./templates/Documents/form.php:117
+msgid "Translate"
+msgstr ""
+
+#: ./templates/Documents/form.php:119
+msgid "Update from the reference"
+msgstr ""
+
+#: ./templates/Documents/form.php:125
+msgid "I have reviewed this translation"
+msgstr ""
+
+#: ./templates/Documents/form.php:141
+msgid "instructors"
+msgstr ""
+
+#: ./templates/Documents/form.php:157
+msgid "What changed in the reference since this translation"
+msgstr ""
+
+#: ./templates/Documents/form.php:169
+msgid "Text is Markdown: ## for a heading, - for a list, **bold**, [a link](https://…), and ![description](attachment:file.png) for an attached image."
+msgstr ""
+
+#: ./templates/Documents/form.php:174
+#: ./templates/Documents/view.php:119
+msgid "Attachments"
+msgstr ""
+
+#: ./templates/Documents/form.php:187
+msgid "The units that own it: their instructors can edit it."
+msgstr ""
+
+#: ./templates/Documents/form.php:192
+msgid "Minor change (spelling, layout): translations stay current"
+msgstr ""
+
+#: ./templates/Documents/form.php:199
+msgid "Save draft"
+msgstr ""
+
+#: ./templates/Documents/index.php:28
+msgid "Only instructors of a unit see these documents, and only for their units."
+msgstr ""
+
+#: ./templates/Documents/index.php:32
+msgid "Search titles"
+msgstr ""
+
+#: ./templates/Documents/index.php:38
+msgid "All units"
+msgstr ""
+
+#: ./templates/Documents/index.php:46
+msgid "Include retired"
+msgstr ""
+
+#: ./templates/Documents/index.php:66
+msgid "Leads to: {0}"
+msgstr ""
+
+#: ./templates/Documents/index.php:79
+#: ./templates/Search/index.php:115
+msgid "Nothing matches."
+msgstr ""
+
+#: ./templates/Documents/index.php:79
+#: ./templates/Units/view.php:37
+msgid "Nothing here yet."
+msgstr ""
+
+#: ./templates/Documents/view.php:54
+msgid "Delete this document and its attachments? Its history is kept."
+msgstr ""
+
+#: ./templates/Documents/view.php:62
+msgid "A draft (revision {0}, {1}) is waiting. This page shows the published version."
+msgstr ""
+
+#: ./templates/Documents/view.php:82
+#: ./templates/element/documents/courses_after.php:94
+msgid "Instructors"
+msgstr ""
+
+#: ./templates/Documents/view.php:88
+msgid "Instructor and learner workbook information is shown to instructors of this document's units."
+msgstr ""
+
+#: ./templates/Documents/view.php:95
+msgid "Used in courses"
+msgstr ""
+
+#: ./templates/Documents/view.php:107
+msgid "Used in curricula"
+msgstr ""
+
+#: ./templates/Documents/view.php:121
+msgid "No attachments."
+msgstr ""
+
+#: ./templates/Documents/view.php:132
+msgid "Remove {0}"
+msgstr ""
+
+#: ./templates/Documents/view.php:132
+msgid "Remove {0}? Text that points to it will show it as missing."
+msgstr ""
+
+#: ./templates/Documents/view.php:143
+msgid "Description (the alternative text of an image)"
+msgstr ""
+
+#: ./templates/Documents/view.php:144
+msgid "Attach"
+msgstr ""
+
+#: ./templates/Documents/view.php:152
+msgid "About this document"
+msgstr ""
+
+#: ./templates/Documents/view.php:154
+msgid "Written in"
+msgstr ""
+
+#: ./templates/Documents/view.php:166
+msgid "Missing"
+msgstr ""
+
+#: ./templates/Documents/view.php:179
+msgid "Review"
+msgstr ""
+
+#: ./templates/Error/error400.php:18
+#: ./templates/Error/error400.php:20
+msgid "Page not available"
+msgstr ""
+
+#: ./templates/Error/error500.php:18
+#: ./templates/Error/error500.php:20
+msgid "Something went wrong"
+msgstr ""
+
+#: ./templates/Error/error500.php:21
+msgid "The error has been logged. Try again, or tell an administrator if it keeps happening."
+msgstr ""
+
+#: ./templates/Help/index.php:14
+#: ./templates/Help/index.php:16
+#: ./templates/Help/view.php:33
+#: ./templates/layout/default.php:59
+msgid "Help"
+msgstr ""
+
+#: ./templates/Help/index.php:17
+msgid "How lo-cms works, screen by screen, with the Floor Fire Warden course as the running example."
+msgstr ""
+
+#: ./templates/Help/index.php:29
+msgid "Type a word of at least two letters."
+msgstr ""
+
+#: ./templates/Help/index.php:31
+msgid "Nothing in the help says all of those words. Try fewer of them, or another word for the same thing."
+msgstr ""
+
+#: ./templates/Help/index.php:52
+msgid "All help topics"
+msgstr ""
+
+#: ./templates/Help/index.php:55
+msgid "No help topics are available to you yet."
+msgstr ""
+
+#: ./templates/Help/index.php:71
+msgid "Not everyone can see this topic."
+msgstr ""
+
+#: ./templates/Help/index.php:26
+msgid "{0} topic mentions “{1}”"
+msgid_plural "{0} topics mention “{1}”"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/Help/view.php:39
+msgid "This topic has not been translated yet. It is shown in English."
+msgstr ""
+
+#: ./templates/Help/view.php:44
+msgid "Uses AI"
+msgstr ""
+
+#: ./templates/Help/view.php:50
+msgid "Help topics"
+msgstr ""
+
+#: ./templates/Home/index.php:11
+#: ./templates/layout/default.php:31
+msgid "Home"
+msgstr ""
+
+#: ./templates/Home/index.php:18
+msgid "Competency-based learning objects"
+msgstr ""
+
+#: ./templates/Home/index.php:19
+msgid "One competency hierarchy for the organization, a competency table for each job, and training material written once and reused wherever the same competency is needed."
+msgstr ""
+
+#: ./templates/Home/index.php:23
+msgid "Search courses, learning objects and more"
+msgstr ""
+
+#: ./templates/Home/index.php:45
+#: ./templates/Units/view.php:35
+msgid "Recently modified"
+msgstr ""
+
+#: ./templates/Proposals/index.php:11
+#: ./templates/Proposals/index.php:13
+#: ./templates/Proposals/view.php:29
+#: ./templates/element/assistant_panel.php:32
+#: ./templates/element/assistant_panel.php:34
+#: ./templates/layout/default.php:105
+msgid "Proposals"
+msgstr ""
+
+#: ./templates/Proposals/index.php:14
+msgid "What the assistant drafted for you. Nothing is saved until you accept or edit it."
+msgstr ""
+
+#: ./templates/Proposals/index.php:16
+msgid "No proposals yet. Ask the assistant for drafts, such as learning objects for a competency."
+msgstr ""
+
+#: ./templates/Proposals/index.php:29
+msgid "Reviewed"
+msgstr ""
+
+#: ./templates/Proposals/index.php:28
+msgid "{0} to review"
+msgid_plural "{0} to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/Proposals/view.php:37
+msgid "Proposed by the assistant on {0}"
+msgstr ""
+
+#: ./templates/Proposals/view.php:42
+msgid "Discard the rest"
+msgstr ""
+
+#: ./templates/Proposals/view.php:44
+msgid "Discard every item still to review?"
+msgstr ""
+
+#: ./templates/Proposals/view.php:61
+msgid "New learning object: {0}"
+msgstr ""
+
+#: ./templates/Proposals/view.php:64
+msgid "Change:"
+msgstr ""
+
+#: ./templates/Proposals/view.php:67
+msgid "a document that no longer exists"
+msgstr ""
+
+#: ./templates/Proposals/view.php:104
+msgid "Struck out: removed. Underlined: added. Translations of the changed fields will be marked as needing review."
+msgstr ""
+
+#: ./templates/Proposals/view.php:115
+msgid "Unit…"
+msgstr ""
+
+#: ./templates/Proposals/view.php:121
+msgid "Accept"
+msgstr ""
+
+#: ./templates/Proposals/view.php:124
+msgid "Discard"
+msgstr ""
+
+#: ./templates/Proposals/view.php:130
+msgid "{0} by {1}, {2}"
+msgstr ""
+
+#: ./templates/Proposals/view.php:133
+msgid "Open it"
+msgstr ""
+
+#: ./templates/Proposals/view.php:38
+msgid "{0} item to review"
+msgid_plural "{0} items to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/Publications/pdf/manual.php:42
+#: ./templates/Publications/pdf/manual.php:136
+msgid "The course"
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:45
+#: ./templates/Publications/pdf/manual.php:156
+msgid "Group {0}: {1}"
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:45
+#: ./templates/Publications/pdf/manual.php:156
+#: ./templates/element/documents/courses_after.php:45
+#: ./templates/element/documents/courses_form_after.php:68
+msgid "Outline"
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:61
+#: ./templates/Publications/pdf/manual.php:201
+msgid "Competency index"
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:101
+msgid "See “{0}”, page {1}."
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:120
+#: ./templates/element/documents/courses_publications.php:27
+#: ./templates/element/documents/courses_publications.php:42
+msgid "Release"
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:122
+#: ./templates/Publications/view.php:56
+#: ./templates/element/documents/courses_publications.php:44
+msgid "Generated"
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:129
+msgid "Contents"
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:141
+#: ./templates/element/documents/courses_meta.php:18
+msgid "Planned duration"
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:176
+#: ./templates/element/documents/learning_activities_meta.php:16
+msgid "Delivery time"
+msgstr ""
+
+#: ./templates/Publications/pdf/manual.php:202
+msgid "The competencies this course teaches, in the order of the competency hierarchy, with the page of each learning object."
+msgstr ""
+
+#: ./templates/Publications/view.php:36
+msgid "Publication"
+msgstr ""
+
+#: ./templates/Publications/view.php:41
+msgid "Open the PDF"
+msgstr ""
+
+#: ./templates/Publications/view.php:43
+msgid "Delete the draft"
+msgstr ""
+
+#: ./templates/Publications/view.php:45
+msgid "Delete this draft? Official releases are kept; drafts can be generated again."
+msgstr ""
+
+#: ./templates/Publications/view.php:58
+#: ./templates/Search/index.php:118
+#: ./templates/element/pagination.php:9
+msgid "Pages"
+msgstr ""
+
+#: ./templates/Publications/view.php:64
+#: ./templates/element/documents/courses_publications.php:53
+msgid "Warnings"
+msgstr ""
+
+#: ./templates/Publications/view.php:74
+msgid "Bill of material"
+msgstr ""
+
+#: ./templates/Publications/view.php:75
+msgid "Every document in this manual, at the revision printed."
+msgstr ""
+
+#: ./templates/Publications/view.php:79
+msgid "Type"
+msgstr ""
+
+#: ./templates/Publications/view.php:81
+#: ./templates/Revisions/index.php:24
+msgid "Revision"
+msgstr ""
+
+#: ./templates/Reviews/index.php:14
+#: ./templates/Reviews/index.php:29
+#: ./templates/Reviews/view.php:48
+#: ./templates/layout/default.php:102
+msgid "Reviews"
+msgstr ""
+
+#: ./templates/Reviews/index.php:21
+#: ./templates/Reviews/view.php:109
+msgid "revision {0}"
+msgstr ""
+
+#: ./templates/Reviews/index.php:33
+msgid "Nothing waits for your review."
+msgstr ""
+
+#: ./templates/Reviews/index.php:37
+msgid "Asked by {0}, {1}"
+msgstr ""
+
+#: ./templates/Reviews/index.php:42
+msgid "Asked for by you"
+msgstr ""
+
+#: ./templates/Reviews/index.php:44
+msgid "You have not asked for a review. Ask from a document's page, under Review."
+msgstr ""
+
+#: ./templates/Reviews/view.php:25
+#: ./templates/Reviews/view.php:54
+msgid "Review: {0}"
+msgstr ""
+
+#: ./templates/Reviews/view.php:38
+msgid "asked for a review"
+msgstr ""
+
+#: ./templates/Reviews/view.php:39
+msgid "approved"
+msgstr ""
+
+#: ./templates/Reviews/view.php:40
+msgid "asked for changes"
+msgstr ""
+
+#: ./templates/Reviews/view.php:41
+msgid "withdrew the request"
+msgstr ""
+
+#: ./templates/Reviews/view.php:42
+msgid "commented"
+msgstr ""
+
+#: ./templates/Reviews/view.php:57
+msgid "Open the document"
+msgstr ""
+
+#: ./templates/Reviews/view.php:66
+#: ./templates/Revisions/compare.php:31
+#: ./templates/Revisions/compare.php:32
+msgid "Revision {0}"
+msgstr ""
+
+#: ./templates/Reviews/view.php:69
+msgid "It has never been approved: read the whole document."
+msgstr ""
+
+#: ./templates/Reviews/view.php:71
+msgid "No changes since the approved revision."
+msgstr ""
+
+#: ./templates/Reviews/view.php:73
+msgid "What changed since the approved revision {0}. Struck out: removed. Underlined: added."
+msgstr ""
+
+#: ./templates/Reviews/view.php:74
+msgid "All fields"
+msgstr ""
+
+#: ./templates/Reviews/view.php:85
+msgid "Your decision"
+msgstr ""
+
+#: ./templates/Reviews/view.php:88
+msgid "Comment (needed to ask for changes)"
+msgstr ""
+
+#: ./templates/Reviews/view.php:90
+msgid "Approve revision {0}"
+msgstr ""
+
+#: ./templates/Reviews/view.php:91
+msgid "Ask for changes"
+msgstr ""
+
+#: ./templates/Reviews/view.php:97
+msgid "Another instructor of the document's units, or a publisher, who has not edited it since its last approval decides this review."
+msgstr ""
+
+#: ./templates/Reviews/view.php:101
+msgid "Thread"
+msgstr ""
+
+#: ./templates/Reviews/view.php:117
+#: ./templates/Reviews/view.php:118
+#: ./templates/Revisions/index.php:27
+msgid "Comment"
+msgstr ""
+
+#: ./templates/Reviews/view.php:122
+msgid "Withdraw the request"
+msgstr ""
+
+#: ./templates/Reviews/view.php:122
+msgid "Withdraw the request?"
+msgstr ""
+
+#: ./templates/Revisions/compare.php:12
+msgid "Changes: {0}"
+msgstr ""
+
+#: ./templates/Revisions/compare.php:20
+#: ./templates/Revisions/index.php:44
+msgid "Changes"
+msgstr ""
+
+#: ./templates/Revisions/compare.php:23
+msgid "Revision {0} compared with revision {1}"
+msgstr ""
+
+#: ./templates/Revisions/compare.php:25
+msgid "No differences."
+msgstr ""
+
+#: ./templates/Revisions/index.php:11
+msgid "History: {0}"
+msgstr ""
+
+#: ./templates/Revisions/index.php:36
+msgid "AI-assisted"
+msgstr ""
+
+#: ./templates/Revisions/index.php:41
+msgid "(restored from revision {0})"
+msgstr ""
+
+#: ./templates/Revisions/index.php:47
+msgid "Restore"
+msgstr ""
+
+#: ./templates/Revisions/index.php:47
+msgid "Restore revision {0}? The current version stays in the history."
+msgstr ""
+
+#: ./templates/Search/index.php:21
+msgid "Document type"
+msgstr ""
+
+#: ./templates/Search/index.php:23
+msgid "Learning strategy"
+msgstr ""
+
+#: ./templates/Search/index.php:49
+msgid "Words to find in titles and text, in any language"
+msgstr ""
+
+#: ./templates/Search/index.php:63
+msgid "Type words to find, or browse everything you can open:"
+msgstr ""
+
+#: ./templates/Search/index.php:63
+msgid "show all"
+msgstr ""
+
+#: ./templates/Search/index.php:66
+msgid "Facets"
+msgstr ""
+
+#: ./templates/Search/index.php:97
+msgid "{0} document"
+msgid_plural "{0} documents"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/Units/view.php:56
+msgid "Authors"
+msgstr ""
+
+#: ./templates/Units/view.php:57
+msgid "The instructors of this unit write and edit its courseware."
+msgstr ""
+
+#: ./templates/element/Admin/filters.php:11
+msgid "Cognitive"
+msgstr ""
+
+#: ./templates/element/Admin/filters.php:11
+msgid "Affective"
+msgstr ""
+
+#: ./templates/element/Admin/filters.php:11
+msgid "Psychomotor"
+msgstr ""
+
+#: ./templates/element/Admin/filters.php:22
+msgid "All"
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:9
+msgid "The assistant is looking it up…"
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:11
+msgid "No conversations yet."
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:13
+msgid "Delete this conversation?"
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:14
+msgid "Ask about the competencies, the courseware or how to use lo-cms. The assistant reads only what you may read, and what it drafts waits for your review."
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:36
+#: ./templates/element/assistant_panel.php:37
+msgid "New conversation"
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:39
+#: ./templates/element/assistant_panel.php:40
+msgid "Conversations"
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:42
+#: ./templates/element/flash/default.php:13
+#: ./templates/element/flash/error.php:13
+#: ./templates/element/flash/info.php:13
+#: ./templates/element/flash/success.php:13
+#: ./templates/element/flash/warning.php:13
+msgid "Close"
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:49
+msgid "Message"
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:50
+msgid "Ask the assistant…"
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:52
+msgid "Answers are written by AI: check them."
+msgstr ""
+
+#: ./templates/element/assistant_panel.php:53
+msgid "Send"
+msgstr ""
+
+#: ./templates/element/audit_table.php:13
+msgid "What"
+msgstr ""
+
+#: ./templates/element/audit_table.php:14
+msgid "Fields"
+msgstr ""
+
+#: ./templates/element/audit_table.php:22
+msgid "{0} #{1} {2}"
+msgstr ""
+
+#: ./templates/element/competency_rows.php:24
+msgid "Environment…"
+msgstr ""
+
+#: ./templates/element/competency_rows.php:30
+msgid "Add the next competency below this row"
+msgstr ""
+
+#: ./templates/element/competency_rows.php:40
+#: ./templates/element/documents/courses_form_after.php:31
+#: ./templates/element/documents/curricula_form_after.php:31
+#: ./templates/element/documents/ordered_list.php:23
+msgid "Remove"
+msgstr ""
+
+#: ./templates/element/competency_rows.php:45
+msgid "Every row needs an environment."
+msgstr ""
+
+#: ./templates/element/competency_rows.php:49
+msgid "Pick competencies from the hierarchy. Select a row first to add the next one below it; otherwise it goes at the end."
+msgstr ""
+
+#: ./templates/element/competency_rows.php:53
+msgid "Insert point"
+msgstr ""
+
+#: ./templates/element/competency_rows.php:70
+msgid "The hierarchy"
+msgstr ""
+
+#: ./templates/element/competency_rows.php:71
+msgid "Filter…"
+msgstr ""
+
+#: ./templates/element/documents/competency_sources_form.php:15
+#: ./templates/element/documents/competency_sources_meta.php:13
+msgid "Provider"
+msgstr ""
+
+#: ./templates/element/documents/competency_sources_form.php:19
+msgid "Who gives the training: a school, a professional body, a manufacturer."
+msgstr ""
+
+#: ./templates/element/documents/competency_sources_form_after.php:11
+#: ./templates/element/documents/competency_sources_meta.php:18
+msgid "Competencies a new hire brings"
+msgstr ""
+
+#: ./templates/element/documents/competency_sources_form_after.php:11
+#: ./templates/element/documents/competency_sources_meta.php:18
+msgid "Competencies it gives"
+msgstr ""
+
+#: ./templates/element/documents/competency_sources_form_after.php:12
+msgid "Each at the environment where the person has shown it. A curriculum counts these towards its competency table."
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:47
+#: ./templates/element/documents/curricula_after.php:45
+msgid "The outline is empty."
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:55
+#: ./templates/element/documents/curricula_after.php:53
+msgid "Group {0}:"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:56
+#: ./templates/element/documents/curricula_after.php:54
+msgid "not translated"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:79
+msgid "Competencies taught"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:96
+#: ./templates/element/documents/courses_form_after.php:157
+msgid "No exams yet."
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:112
+msgid "Checks"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:112
+msgid "AI"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:113
+msgid "A model reads the outline and suggests; nothing is changed."
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:115
+msgid "Check the timeframe"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:116
+msgid "Check the alignment"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:121
+msgid "Set a planned duration to check the timeframe."
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:122
+msgid "The activities fit the planned duration ({0} of {1})."
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:123
+msgid "The activities take {0}, {1} more than the planned {2}. Options:"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:124
+msgid "Activities without a delivery time are not counted."
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:126
+msgid "Drop"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:127
+msgid "Move to recruitment or a prerequisite"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:128
+msgid "Lower a verb or environment"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:129
+msgid "Lengthen the course"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:131
+msgid "Aligned"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:131
+msgid "Warning"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:131
+msgid "Problem"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:132
+msgid "The outline teaches no sub-competency yet."
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:133
+msgid "Suggestion:"
+msgstr ""
+
+#: ./templates/element/documents/courses_after.php:134
+msgid "The check could not be run. Try again later."
+msgstr ""
+
+#: ./templates/element/documents/courses_form.php:13
+msgid "Planned duration (minutes)"
+msgstr ""
+
+#: ./templates/element/documents/courses_form.php:18
+msgid "Compared with the delivery time of the outline's activities."
+msgstr ""
+
+#: ./templates/element/documents/courses_form.php:22
+msgid "Prerequisite courses"
+msgstr ""
+
+#: ./templates/element/documents/courses_form.php:30
+msgid "No other course yet."
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:28
+msgid "Under the activity above / directly in the group"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:42
+#: ./templates/element/documents/courses_form_after.php:45
+#: ./templates/element/documents/courses_form_after.php:77
+#: ./templates/element/documents/curricula_form_after.php:41
+#: ./templates/element/documents/curricula_form_after.php:44
+#: ./templates/element/documents/curricula_form_after.php:74
+msgid "Group title"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:69
+msgid "Groups (modules), the learning activities in each with the learning objects they cover, and learning objects taught directly in a group. Drag a row or use the arrows; an activity moves with its learning objects."
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:75
+#: ./templates/element/documents/curricula_form_after.php:72
+msgid "Group"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:82
+msgid "Learning activity (with its learning objects)"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:85
+#: ./templates/element/documents/courses_form_after.php:97
+#: ./templates/element/documents/curricula_form.php:14
+#: ./templates/element/documents/curricula_form_after.php:83
+#: ./templates/element/documents/learning_objects_form.php:17
+#: ./templates/element/documents/ordered_list.php:30
+msgid "Choose…"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:119
+msgid "The outline is empty. Add a group, then the activities and learning objects it holds."
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:128
+msgid "Replace the outline with the proposal? (Nothing is saved until you save.)"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:129
+msgid "Propose an outline"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:133
+msgid "Replace the introduction, summary and course standards with a draft?"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:134
+msgid "Draft the course texts"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:138
+msgid "An outline is proposed from the learning objects already in it, or from those you pick here:"
+msgstr ""
+
+#: ./templates/element/documents/courses_form_after.php:139
+msgid "Learning objects to start from"
+msgstr ""
+
+#: ./templates/element/documents/courses_meta.php:19
+#: ./templates/element/documents/learning_activities_meta.php:15
+#: ./templates/element/documents/learning_activities_meta.php:17
+msgid "Not set"
+msgstr ""
+
+#: ./templates/element/documents/courses_meta.php:20
+msgid "Delivery time of the activities"
+msgstr ""
+
+#: ./templates/element/documents/courses_meta.php:24
+msgid "{0} over the planned duration"
+msgstr ""
+
+#: ./templates/element/documents/courses_meta.php:26
+msgid "Fits the planned duration"
+msgstr ""
+
+#: ./templates/element/documents/courses_meta.php:32
+msgid "Prerequisites"
+msgstr ""
+
+#: ./templates/element/documents/courses_meta.php:35
+#: ./templates/element/documents/learning_activities_meta.php:19
+#: ./templates/element/documents/learning_activities_meta.php:21
+msgid "None"
+msgstr ""
+
+#: ./templates/element/documents/courses_meta.php:41
+msgid "Required by"
+msgstr ""
+
+#: ./templates/element/documents/courses_meta.php:29
+msgid "{0} activity has no delivery time."
+msgid_plural "{0} activities have no delivery time."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/element/documents/courses_publications.php:24
+#: ./templates/element/documents/courses_publications.php:41
+msgid "Manual"
+msgstr ""
+
+#: ./templates/element/documents/courses_publications.php:33
+msgid "Generate"
+msgstr ""
+
+#: ./templates/element/documents/courses_publications.php:65
+msgid "No manual generated yet."
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:43
+#: ./templates/element/documents/curricula_form_after.php:65
+msgid "Curriculum outline"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:77
+msgid "Coverage of the competency table"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:79
+msgid "The competency table has no rows yet."
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:81
+msgid "For each competency the table asks for: the staffing processes, external training and courses of the outline that give it, and the environment they reach."
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:91
+msgid "{0} of {1} competencies covered"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:104
+#: ./templates/element/documents/curricula_form_after.php:116
+msgid "Required"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:105
+msgid "Coverage"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:106
+msgid "Acquired through"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:115
+msgid "{0} of {1} sub-competencies at the required environment"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:118
+msgid "Short of"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:131
+msgid "Below the required environment"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:145
+msgid "Taught directly in a group, without an activity: no environment."
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:145
+msgid "no environment"
+msgstr ""
+
+#: ./templates/element/documents/curricula_after.php:151
+msgid "{0} of {1}"
+msgstr ""
+
+#: ./templates/element/documents/curricula_form.php:12
+msgid "Competency table it leads to"
+msgstr ""
+
+#: ./templates/element/documents/curricula_form.php:16
+msgid "The job or role: its coverage is worked out against this table."
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:59
+msgid "No staffing process yet."
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:60
+msgid "No external training yet."
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:61
+msgid "No course yet."
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:66
+msgid "Groups (stages, such as recruitment, initial training, on the job), and in each the staffing processes, external training and courses, in order. Drag a row or use the arrows; a group moves with what it holds."
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:105
+msgid "The outline is empty. Add a group, then what it holds."
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:110
+msgid "Replace the outline with the draft? (Nothing is saved until you save.)"
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:117
+msgid "Provided by"
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:118
+msgid "Why"
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:119
+msgid "nothing yet (a gap)"
+msgstr ""
+
+#: ./templates/element/documents/curricula_form_after.php:121
+msgid "Draft a qualification process"
+msgstr ""
+
+#: ./templates/element/documents/curricula_meta.php:13
+msgid "Leads to"
+msgstr ""
+
+#: ./templates/element/documents/curricula_meta.php:16
+msgid "Planned duration of the courses"
+msgstr ""
+
+#: ./templates/element/documents/curricula_meta.php:19
+msgid "{0} course has no planned duration."
+msgid_plural "{0} courses have no planned duration."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ./templates/element/documents/exams_form.php:12
+msgid "Sub-competencies it assesses"
+msgstr ""
+
+#: ./templates/element/documents/exams_form.php:18
+msgid "Hold Ctrl (or ⌘) to choose several."
+msgstr ""
+
+#: ./templates/element/documents/exams_form.php:25
+msgid "Assesses: {0}"
+msgstr ""
+
+#: ./templates/element/documents/exams_form.php:26
+msgid "Draft exam items"
+msgstr ""
+
+#: ./templates/element/documents/exams_meta.php:9
+msgid "Assesses"
+msgstr ""
+
+#: ./templates/element/documents/exams_meta.php:11
+msgid "No sub-competency chosen yet."
+msgstr ""
+
+#: ./templates/element/documents/learning_activities_after.php:9
+msgid "Learning objects covered"
+msgstr ""
+
+#: ./templates/element/documents/learning_activities_after.php:11
+msgid "None yet."
+msgstr ""
+
+#: ./templates/element/documents/learning_activities_form.php:19
+msgid "Learning objects it covers"
+msgstr ""
+
+#: ./templates/element/documents/learning_activities_form.php:23
+msgid "No learning objects yet."
+msgstr ""
+
+#: ./templates/element/documents/learning_activities_form.php:26
+msgid "(not set)"
+msgstr ""
+
+#: ./templates/element/documents/learning_activities_form.php:27
+msgid "Delivery time (minutes)"
+msgstr ""
+
+#: ./templates/element/documents/learning_activities_form.php:31
+msgid "Use this"
+msgstr ""
+
+#: ./templates/element/documents/learning_activities_form.php:32
+msgid "Suggest activities"
+msgstr ""
+
+#: ./templates/element/documents/learning_objects_after.php:19
+msgid "Reference: {0}"
+msgstr ""
+
+#: ./templates/element/documents/learning_objects_after.php:26
+msgid "Taught in"
+msgstr ""
+
+#: ./templates/element/documents/learning_objects_form.php:19
+msgid "The one sub-competency this learning object is built around."
+msgstr ""
+
+#: ./templates/element/documents/learning_objects_form.php:26
+msgid "References it includes"
+msgstr ""
+
+#: ./templates/element/documents/learning_objects_form.php:30
+msgid "No references. Shared material lives in references, included here rather than copied."
+msgstr ""
+
+#: ./templates/element/documents/learning_objects_form.php:38
+msgid "Replace the reference, instructor and learner workbook information with a draft?"
+msgstr ""
+
+#: ./templates/element/documents/learning_objects_form.php:39
+msgid "Draft the content"
+msgstr ""
+
+#: ./templates/element/documents/reference_documents_after.php:8
+msgid "Included in"
+msgstr ""
+
+#: ./templates/element/documents/reference_documents_after.php:10
+msgid "No learning object includes it yet."
+msgstr ""
+
+#: ./templates/element/documents/reference_documents_form.php:9
+msgid "Competency (optional)"
+msgstr ""
+
+#: ./templates/element/documents/reference_documents_form.php:12
+msgid "Tie the reference to the competency it supports, if it has one."
+msgstr ""
+
+#: ./templates/element/help/search_form.php:12
+msgid "Search the help"
+msgstr ""
+
+#: ./templates/element/pagination.php:11
+msgid "previous"
+msgstr ""
+
+#: ./templates/element/pagination.php:13
+msgid "next"
+msgstr ""
+
+#: ./templates/element/pagination.php:15
+msgid "Page {{page}} of {{pages}}, {{count}} in all"
+msgstr ""
+
+#: ./templates/element/review_state.php:21
+msgid "Revision {0}, by {1}, {2}"
+msgstr ""
+
+#: ./templates/element/review_state.php:23
+msgid "Changed since: revision {0} is not approved yet. Official manuals print revision {1}."
+msgstr ""
+
+#: ./templates/element/review_state.php:26
+msgid "Not yet approved"
+msgstr ""
+
+#: ./templates/element/review_state.php:32
+msgid "Review requested by {0} from {1}."
+msgstr ""
+
+#: ./templates/element/review_state.php:33
+msgid "Review requested by {0}."
+msgstr ""
+
+#: ./templates/element/review_state.php:34
+#: ./templates/element/review_state.php:39
+msgid "Open the review"
+msgstr ""
+
+#: ./templates/element/review_state.php:38
+msgid "{0} asked for changes."
+msgstr ""
+
+#: ./templates/element/review_state.php:45
+msgid "Ask for a review"
+msgstr ""
+
+#: ./templates/element/review_state.php:48
+msgid "Reviewer"
+msgstr ""
+
+#: ./templates/element/review_state.php:50
+msgid "Anyone who may review it"
+msgstr ""
+
+#: ./templates/element/review_state.php:56
+msgid "What to look at (optional)"
+msgstr ""
+
+#: ./templates/element/review_state.php:59
+msgid "Ask for a review of revision {0}"
+msgstr ""
+
+#: ./templates/element/review_state.php:62
+msgid "Nobody else may review it yet: it needs another instructor of its units, or a publisher."
+msgstr ""
+
+#: ./templates/layout/default.php:15
+#: ./templates/layout/default.php:25
+#: ./templates/layout/error.php:11
+msgid "lo-cms"
+msgstr ""
+
+#: ./templates/layout/default.php:22
+msgid "Skip to content"
+msgstr ""
+
+#: ./templates/layout/default.php:26
+msgid "Menu"
+msgstr ""
+
+#: ./templates/layout/default.php:108
+msgid "Change password"
+msgstr ""
+
+#: ./templates/layout/default.php:110
+msgid "Sign out"
+msgstr ""
+
+#: ./templates/layout/default.php:114
+msgid "Sign in"
+msgstr ""
+
+#: ./templates/layout/default.php:127
+msgid "lo-cms: competency-based learning objects"
+msgstr ""
+
+#: ./templates/layout/default.php:128
+msgid "Licence: AGPL-3.0"
+msgstr ""
+
+#: ./templates/layout/error.php:18
+msgid "Back to the home page"
+msgstr ""
+

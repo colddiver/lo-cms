@@ -1,0 +1,22 @@
+/* lo-cms: small additions to Bootstrap 5. */
+.table-actions { white-space: nowrap; width: 1%; }
+.diff-changed { background: var(--bs-warning-bg-subtle); }
+pre.json { white-space: pre-wrap; word-break: break-word; font-size: .85em; }
+.users.form { max-width: 28rem; margin: 2rem auto; }
+.users.form fieldset legend { font-size: 1.25rem; margin-bottom: 1rem; }
+.users.form .btn, .users.form button[type=submit] { margin-top: .5rem; }
+
+/* Header links stay on one line (French labels are long); the menu collapses on narrow screens. */
+.navbar-nav .nav-link { white-space: nowrap; }
+
+/* The assistant panel (templates/element/assistant_panel.php). */
+.assistant-panel { --bs-offcanvas-width: min(32rem, 100vw); }
+.assistant-user { max-width: 85%; width: fit-content; background: var(--bs-primary-bg-subtle); border-radius: .75rem; padding: .4rem .75rem; white-space: pre-wrap; }
+.assistant-answer > :last-child { margin-bottom: 0; }
+.assistant-answer h4, .assistant-answer h5, .assistant-answer h6 { font-size: 1rem; font-weight: 600; }
+.assistant-answer table { font-size: .875rem; }
+
+/* Proposals (templates/Proposals/view.php) and word differences. */
+.diff del { background: var(--bs-danger-bg-subtle); }
+.diff ins { background: var(--bs-success-bg-subtle); }
+.proposal-text > :last-child { margin-bottom: 0; }

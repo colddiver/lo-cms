@@ -1,0 +1,108 @@
+{
+  "tables": [
+    {
+      "key": "employee",
+      "title": {
+        "en": "Employee",
+        "fr": "Employé"
+      },
+      "job": {
+        "en": "Every employee of the building",
+        "fr": "Tout employé de l'immeuble"
+      },
+      "owner": "Facilities management",
+      "description": {
+        "en": "What every employee must know to act safely when a fire breaks out.",
+        "fr": "Ce que tout employé doit savoir pour agir de façon sécuritaire en cas d'incendie."
+      },
+      "items": [
+        [
+          "fire-classes",
+          "X"
+        ],
+        [
+          "pass-technique",
+          "A"
+        ],
+        [
+          "operate-extinguisher",
+          "A"
+        ],
+        [
+          "evacuation-routes",
+          "A"
+        ],
+        [
+          "fire-alarm",
+          "A"
+        ],
+        [
+          "emergency-call",
+          "A"
+        ]
+      ]
+    },
+    {
+      "key": "floor-fire-warden",
+      "title": {
+        "en": "Floor fire warden",
+        "fr": "Responsable d'étage en cas d'incendie"
+      },
+      "job": {
+        "en": "Employee designated as fire warden for a floor",
+        "fr": "Employé désigné responsable d'étage en cas d'incendie"
+      },
+      "owner": "Facilities management",
+      "description": {
+        "en": "The same competencies as every employee, at higher environments, and the warden's own.",
+        "fr": "Les mêmes compétences que tout employé, à des environnements plus exigeants, et celles propres au responsable d'étage."
+      },
+      "items": [
+        [
+          "fire-classes",
+          "A"
+        ],
+        [
+          "extinguisher-labels",
+          "A"
+        ],
+        [
+          "pass-technique",
+          "A"
+        ],
+        [
+          "operate-extinguisher",
+          "S"
+        ],
+        [
+          "evacuation-routes",
+          "A"
+        ],
+        [
+          "fire-alarm",
+          "A"
+        ],
+        [
+          "warden-role",
+          "A"
+        ],
+        [
+          "coordinate-evacuation",
+          "O"
+        ],
+        [
+          "floor-sweep",
+          "S"
+        ],
+        [
+          "emergency-call",
+          "A"
+        ],
+        [
+          "status-report",
+          "A"
+        ]
+      ]
+    }
+  ]
+}

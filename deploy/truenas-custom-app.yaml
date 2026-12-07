@@ -1,0 +1,30 @@
+# TrueNAS SCALE: Apps > Discover Apps > Custom App > Install via YAML.
+# Replace the values marked CHANGE, and the dataset path.
+# TrueNAS pulls the image from a registry: build it from the Dockerfile
+# (docker build -t <registry>/lo-cms:<version> .) and push it to one TrueNAS can reach.
+services:
+  lo-cms:
+    image: registry.example.org/lo-cms:latest   # CHANGE: your registry and version
+    restart: unless-stopped
+    ports:
+      - "30880:8080"
+    environment:
+      DATA_DIR: /data
+      SECURITY_SALT: "CHANGE-to-a-long-random-string"
+      APP_FULL_BASE_URL: "https://lo-cms.example.org"   # CHANGE
+      ADMIN_USERNAME: admin
+      ADMIN_EMAIL: "admin@example.org"                  # CHANGE
+      # ADMIN_PASSWORD: ""   # else generated and printed in the app log on first start
+      EMAIL_TRANSPORT_DEFAULT_URL: "smtp://mail.example.org:587?tls=true"   # CHANGE
+      EMAIL_FROM: "lo-cms@example.org"                  # CHANGE: else lo-cms@localhost
+      GUEST_ACCESS: "false"
+      # Optional: MariaDB instead of SQLite in /data.
+      # DATABASE_URL: "mysql://locms:secret@<db host>/locms?encoding=utf8mb4"
+      # Optional: load the invented Floor Fire Warden dataset at first setup (demos, training).
+      # REFERENCE_DATA: "true"
+      # Optional: AI connections (AI_CONNECTION_1_NAME…, AI_CATEGORY_…), see .env.example; the
+      # settings page wins over them.
+    volumes:
+      - type: bind
+        source: /mnt/pool/apps/lo-cms   # CHANGE: a dataset for lo-cms data
+        target: /data
