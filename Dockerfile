@@ -12,7 +12,7 @@
 # it is not installed here (docker/php.ini configures it). icu-data-full: Alpine's icu-libs carries
 # English data only, and French dates and numbers need the rest. gd: images in generated manuals
 # (dompdf).
-FROM php:8.5-fpm-alpine AS base
+FROM php:8.5.14-fpm-alpine AS base
 RUN apk add --no-cache icu-libs icu-data-full libzip libpng libjpeg-turbo libwebp \
     && apk add --no-cache --virtual .build icu-dev libzip-dev libpng-dev libjpeg-turbo-dev libwebp-dev $PHPIZE_DEPS \
     && docker-php-ext-configure gd --with-jpeg --with-webp \
